@@ -3,11 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KOSX 11.28 深圳前海线下交流会 · 完整复盘与会议纪要拆解</title>
-  <meta name="description" content="2026年11月28日 KOSX 深圳前海线下交流会完整复盘：得否《先有麻烦，才有产品》、娄哥&ADmall《AI充值与求职壁垒》、Kim《Orbital与上下文主权》、4人圆桌《真枪实弹：从使用到变现走通的路》及自由麦精华。" />
-  <meta property="og:title" content="KOSX 11.28 深圳前海线下交流会 · 完整复盘拆解" />
-  <meta property="og:description" content="Build something real —— 面向现场与未到场社群成员的全流程复盘、方法论拆解、踩坑账本与资源清单。" />
+  <title>KOSX 11.28 深圳前海线下交流会 · 深度复盘与交互学习手记</title>
+  <meta name="description" content="2026年11月28日 KOSX 深圳前海线下交流会深度复盘：基于两段共3小时45分钟完整逐字稿、活动群聊与嘉宾课件，全面拆解得否《先有麻烦，才有产品》、娄哥《AI求职壁垒与行业深挖》、Kim《Orbital与上下文主权》、圆桌五大议题交锋与自由麦实战复盘。" />
+  <meta property="og:title" content="KOSX 11.28 深圳前海线下交流会 · 深度复盘与交互学习手记" />
+  <meta property="og:description" content="Build something real —— 给在场复盘者与未到场社群成员的全流程拆解、方法论框架、观点碰撞与可执行行动清单。" />
   <meta property="og:type" content="article" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2315332A'/%3E%3Crect x='5' y='5' width='54' height='54' rx='8' fill='none' stroke='%23C43D2B' stroke-width='2.5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='Georgia,serif' font-size='34' font-weight='700' fill='%23F6F1E7'%3EK%3C/text%3E%3C/svg%3E" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+SC:wght@400;500;600;700&family=Noto+Serif+SC:wght@600;700;900&display=swap" rel="stylesheet" media="print" onload="this.media='all'" />
@@ -18,89 +19,100 @@
   <div class="progress-bar" id="progressBar" aria-hidden="true"></div>
   <div class="paper-grain" aria-hidden="true"></div>
 
-  <!-- Top Utility Header -->
-  <header class="site-header">
+  <!-- Top Utility Bar -->
+  <header class="site-header" id="siteHeader">
     <div class="header-inner">
       <a href="#top" class="brand">
-        <span class="brand-dot"></span>
-        <span class="brand-text">KOSX · 11.28 深圳前海复盘刊</span>
+        <span class="brand-seal" aria-hidden="true">K</span>
+        <span class="brand-meta">
+          <strong>KOSX 11.28 深圳复盘手记</strong>
+          <small>前海 Konnect · 完整逐字稿深拆</small>
+        </span>
       </a>
-      <nav class="header-nav" aria-label="快速跳转">
-        <a href="#overview">议程全景</a>
-        <a href="#session-defou">得否·做产品</a>
-        <a href="#session-lou">娄哥·求职与充值</a>
-        <a href="#session-kim">Kim·Orbital</a>
-        <a href="#roundtable">圆桌·真枪实弹</a>
-        <a href="#openmic">自由麦</a>
-        <a href="#resources">资源清单</a>
-      </nav>
-      <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-expanded="false" aria-controls="mobileDrawer">
-        目录
-      </button>
+
+      <div class="header-search-wrap" id="searchWrap">
+        <input type="search" id="pageSearch" placeholder="搜嘉宾、术语、案例、金句… (按 / 聚焦)" aria-label="站内搜索复盘内容" autocomplete="off" />
+        <span class="kbd-hint" aria-hidden="true">/</span>
+        <span class="search-badge" id="searchCount" hidden></span>
+        <div class="search-dropdown" id="searchDropdown" hidden role="region" aria-label="匹配结果"></div>
+      </div>
+
+      <div class="header-actions">
+        <a href="https://x.com/_HIT_SZ_" class="pill-btn pill-x" target="_blank" rel="noopener noreferrer" aria-label="在 X 上关注 @_HIT_SZ_">𝕏 @_HIT_SZ_</a>
+        <button type="button" class="pill-btn pill-wechat" data-scroll-contact>微信联系</button>
+        <a href="#playbook" class="pill-btn pill-accent">行动清单</a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" type="button" aria-expanded="false" aria-controls="mobileDrawer">目录</button>
+      </div>
     </div>
-    <div class="mobile-drawer" id="mobileDrawer" hidden>
-      <a href="#overview">00 议程全景</a>
-      <a href="#session-kosx">01 KOSX 四个月成绩单</a>
-      <a href="#session-defou">02 得否：先有麻烦，才有产品</a>
-      <a href="#session-lou">03 娄哥 & ADmall：求职壁垒与充值</a>
-      <a href="#session-kim">04 Kim：Orbital 与上下文主权</a>
-      <a href="#roundtable">05 圆桌：从使用到变现走通的路</a>
-      <a href="#openmic">06 自由麦亮点速递</a>
-      <a href="#resources">07 现场项目与资源清单</a>
-    </div>
+
+    <nav class="mobile-drawer" id="mobileDrawer" hidden aria-label="移动端章节目录">
+      <a href="#overview">00 议程时间轴与关键数字</a>
+      <a href="#session-kosx">01 KOSX 四个月全景</a>
+      <a href="#session-defou">02 得否 · 先有麻烦再做产品</a>
+      <a href="#session-lou">03 娄哥 · 求职壁垒与行业深挖</a>
+      <a href="#session-kim">04 Kim · Orbital 上下文主权</a>
+      <a href="#roundtable">05 圆桌 · 五大议题碰撞与复盘</a>
+      <a href="#openmic">06 自由麦 · 124:1 与大二破局</a>
+      <a href="#playbook">07 分角色可执行行动清单</a>
+      <a href="#resources">08 现场项目链接与资源</a>
+      <a href="#authorCard">联系整理者（X · 微信）</a>
+    </nav>
   </header>
 
-  <!-- Hero Broadsheet -->
+  <!-- Editorial Hero -->
   <section class="hero" id="top">
+    <div class="hero-ambient" aria-hidden="true"></div>
     <div class="container hero-grid">
       <div class="hero-main">
         <div class="eyebrow-row">
-          <span class="tag tag-accent">现场全记录复盘</span>
-          <span class="mono-meta">2026.11.28 SAT · 14:10–18:03 · 深圳前海 KONNECT BY KOS</span>
+          <span class="tag tag-accent">KOSX 深圳前海线下交流会</span>
+          <span class="mono-meta">2026.11.28 SAT · 14:10–18:03 · KONNECT BY KOS</span>
         </div>
         <h1 class="hero-title">
-          Build something real<br />
-          <span class="hero-title-zh">真枪实弹：从使用到变现走通的路</span>
+          <span class="hero-en">Build something real</span>
+          <span class="hero-zh">从真实麻烦做出产品，守住上下文主权，走通 AI 变现闭环</span>
         </h1>
         <p class="hero-lead">
-          一份同时写给<strong>在场参会者复盘查漏</strong>与<strong>未到场成员身临其境读懂整场</strong>的深度纪要拆解。整合两段共 3 小时 45 分钟的飞书妙记原始逐字稿、活动群聊实时记录与嘉宾课件，保留真实数据、踩坑账本、现场 Q&amp;A 交锋与可直接抄作业的工具链。
+          基于今天下午<strong>两段共 3 小时 45 分钟完整飞书妙记原始逐字稿</strong>、微信活动群实时记录与嘉宾完整课件交叉核对深度拆解。无论你在现场想二次复盘查漏，还是没到场想完整吸收整场逻辑与交锋，都能直接读透每位嘉宾的方法论、踩坑细节与可抄作业的实操框架。
         </p>
 
-        <div class="hero-stats" role="list" aria-label="本场关键数据">
-          <div class="stat-card" role="listitem">
-            <span class="stat-num">3h 45m</span>
-            <span class="stat-label">两段完整逐字稿深度提炼</span>
+        <div class="hero-kpis" role="list" aria-label="本场核心数据">
+          <div class="kpi-card" role="listitem">
+            <span class="kpi-num">3h 45m</span>
+            <span class="kpi-label">两段完整录音逐字稿深拆</span>
           </div>
-          <div class="stat-card" role="listitem">
-            <span class="stat-num">3 + 4 + 2</span>
-            <span class="stat-label">主题分享 / 圆桌对谈 / 自由麦</span>
+          <div class="kpi-card" role="listitem">
+            <span class="kpi-num">3 + 5 + 2</span>
+            <span class="kpi-label">主题深讲 / 圆桌5议题 / 自由麦</span>
           </div>
-          <div class="stat-card" role="listitem">
-            <span class="stat-num">564人 / 25个</span>
-            <span class="stat-label">KOSX 主群规模 / X 破万粉成员</span>
+          <div class="kpi-card" role="listitem">
+            <span class="kpi-num">564人 / 25万粉</span>
+            <span class="kpi-label">KOSX 主群规模 / X 破万粉成员</span>
           </div>
-          <div class="stat-card" role="listitem">
-            <span class="stat-num">40+</span>
-            <span class="stat-label">现场实践者、学生与创业者</span>
+          <div class="kpi-card" role="listitem">
+            <span class="kpi-num">15 项</span>
+            <span class="kpi-label">可勾选分角色复盘行动清单</span>
           </div>
         </div>
       </div>
 
       <aside class="hero-aside">
-        <div class="aside-card">
-          <div class="aside-head">
-            <span class="aside-kicker">ONE-LINE TAKEAWAY</span>
-            <span class="aside-badge">全场核心主线</span>
+        <div class="thesis-card">
+          <div class="thesis-top">
+            <span class="thesis-kicker">SYNTHESIS · 整场底层主线</span>
+            <span class="thesis-seal">三层共识</span>
           </div>
-          <blockquote class="aside-quote">
-            「以前卡在会不会写代码，现在卡在能不能想清楚、说清楚；模型只是电力，Agent 随时可换，真正留在自己手里的工厂是业务上下文，先解决一个真实的小麻烦再跑通商业闭环。」
-          </blockquote>
-          <div class="source-pills">
-            <a href="https://vi8r050ecuz.feishu.cn/minutes/obcnh18di9ubv1t6j3b5w3ft" target="_blank" rel="noopener noreferrer" class="source-link">
-              飞书妙记·上半场 (2h10m) ↗
+          <ol class="thesis-list">
+            <li><strong>做产品层（得否）</strong>：以前卡在会不会写代码，现在卡在能不能想清楚、说清楚——先拿真实麻烦做减法，拿真实样本验收。</li>
+            <li><strong>工程资产层（Kim）</strong>：大模型只是电力，Agent 是随时可换的工人，真正属于你的工厂是按「项目」沉淀的<strong>上下文主权</strong>。</li>
+            <li><strong>求职与变现层（娄哥 + 圆桌）</strong>：把一件小事挖到一万米深；用低成本试错找普通人的共性需求，算清底线与合同边界，远离盲目重仓 All in。</li>
+          </ol>
+          <div class="thesis-sources">
+            <a href="https://vi8r050ecuz.feishu.cn/minutes/obcnh18di9ubv1t6j3b5w3ft" target="_blank" rel="noopener noreferrer" class="source-chip">
+              <span>飞书妙记 · 上半场 (14:10–16:21)</span><em>↗</em>
             </a>
-            <a href="https://vi8r050ecuz.feishu.cn/minutes/obcnh3oyn6q88oza1m76c34c" target="_blank" rel="noopener noreferrer" class="source-link">
-              飞书妙记·下半场 (1h33m) ↗
+            <a href="https://vi8r050ecuz.feishu.cn/minutes/obcnh3oyn6q88oza1m76c34c" target="_blank" rel="noopener noreferrer" class="source-chip">
+              <span>飞书妙记 · 下半场 (16:28–18:02)</span><em>↗</em>
             </a>
           </div>
         </div>
@@ -108,688 +120,947 @@
     </div>
   </section>
 
-  <!-- Sticky Control Bar: Persona Lens + Quick Search -->
-  <section class="control-strip" aria-label="阅读视角与站内检索">
-    <div class="container control-inner">
-      <div class="lens-group" role="tablist" aria-label="按关注视角筛选">
+  <!-- Perspective Filter Bar -->
+  <section class="lens-strip" aria-label="按读者视角筛选章节">
+    <div class="container lens-inner">
+      <div class="lens-tabs" role="tablist" aria-label="阅读视角">
         <button class="lens-btn is-active" data-lens="all" role="tab" aria-selected="true">全部全景</button>
-        <button class="lens-btn" data-lens="product" role="tab" aria-selected="false">做产品 / 找需求</button>
-        <button class="lens-btn" data-lens="context" role="tab" aria-selected="false">上下文与工程</button>
-        <button class="lens-btn" data-lens="career" role="tab" aria-selected="false">求职 / 校招 / 转型</button>
-        <button class="lens-btn" data-lens="money" role="tab" aria-selected="false">变现与踩坑账本</button>
+        <button class="lens-btn" data-lens="product" role="tab" aria-selected="false">想做产品 / 找真需求</button>
+        <button class="lens-btn" data-lens="context" role="tab" aria-selected="false">上下文与 Agent 工程</button>
+        <button class="lens-btn" data-lens="career" role="tab" aria-selected="false">求职 / 校招 / 职场转型</button>
+        <button class="lens-btn" data-lens="money" role="tab" aria-selected="false">商业变现与避坑账本</button>
       </div>
-      <div class="search-box">
-        <input type="search" id="pageSearch" placeholder="搜关键词：Stripe / Orbital / 算力 / 简历 / 5000..." aria-label="在复盘内容中搜索关键词" />
-        <span class="search-count" id="searchCount"></span>
+      <div class="lens-tools">
+        <button type="button" class="tool-btn" id="expandAllQa">展开全部 Q&amp;A</button>
+        <button type="button" class="tool-btn" id="collapseAllQa">收起全部 Q&amp;A</button>
       </div>
     </div>
   </section>
 
-  <!-- Main Editorial Layout -->
-  <div class="container page-layout">
-    <!-- Left Sticky Outline Rail (Desktop) -->
+  <!-- Two-column Reading Workspace -->
+  <div class="container workspace">
     <aside class="toc-rail" aria-label="章节导航">
       <div class="toc-sticky">
-        <div class="toc-title">内容索引</div>
+        <div class="toc-header">
+          <span>CHAPTERS</span>
+          <strong id="readPercent">0%</strong>
+        </div>
         <ol class="toc-list" id="tocList">
-          <li><a href="#overview" class="toc-link"><span>00</span> 整场议程时间轴</a></li>
-          <li><a href="#session-kosx" class="toc-link"><span>01</span> KOSX 4 个月回顾</a></li>
+          <li><a href="#overview" class="toc-link"><span>00</span> 议程时间轴 &amp; 数据墙</a></li>
+          <li><a href="#session-kosx" class="toc-link"><span>01</span> KOSX 四个月全景</a></li>
           <li><a href="#session-defou" class="toc-link"><span>02</span> 得否 · 先有麻烦再做产品</a></li>
-          <li><a href="#session-lou" class="toc-link"><span>03</span> 娄哥 · 求职壁垒与 ADmall</a></li>
+          <li><a href="#session-lou" class="toc-link"><span>03</span> 娄哥 · 求职与行业深挖</a></li>
           <li><a href="#session-kim" class="toc-link"><span>04</span> Kim · Orbital 上下文主权</a></li>
-          <li><a href="#roundtable" class="toc-link"><span>05</span> 圆桌 · 四人变现与踩坑</a></li>
-          <li><a href="#openmic" class="toc-link"><span>06</span> 自由麦 · 124:1 与 X Money</a></li>
-          <li><a href="#resources" class="toc-link"><span>07</span> 项目链接与招募清单</a></li>
+          <li><a href="#roundtable" class="toc-link"><span>05</span> 圆桌 · 五大议题碰撞</a></li>
+          <li><a href="#openmic" class="toc-link"><span>06</span> 自由麦 · 一线实况</a></li>
+          <li><a href="#playbook" class="toc-link"><span>07</span> 分角色行动清单</a></li>
+          <li><a href="#resources" class="toc-link"><span>08</span> 现场项目与资源</a></li>
         </ol>
-        <div class="toc-actions">
-          <button type="button" class="btn-outline-sm" id="expandAllQa">展开全部 Q&amp;A</button>
-          <button type="button" class="btn-outline-sm" id="collapseAllQa">收起全部 Q&amp;A</button>
+        <div class="toc-author-mini">
+          <span>整理制作 · <strong>siuser小伟</strong></span>
+          <div class="mini-links">
+            <a href="https://x.com/_HIT_SZ_" target="_blank" rel="noopener noreferrer">𝕏 @_HIT_SZ_</a>
+            <button type="button" class="mini-wechat" data-scroll-contact>微信二维码</button>
+          </div>
         </div>
       </div>
     </aside>
 
-    <!-- Right Main Content -->
     <main class="content-column" id="mainContent">
 
-      <!-- 00: Timeline Overview -->
-      <section class="chapter" id="overview" data-tags="all product context career money">
+      <!-- 00: Timeline & Key Numbers Wall -->
+      <section class="chapter reveal" id="overview" data-tags="all product context career money" data-title="00 全下午议程时间轴与高密数据墙">
         <div class="chapter-head">
           <span class="chapter-num">00</span>
           <div>
-            <p class="chapter-kicker">AGENDA &amp; TIMELINE</p>
-            <h2 class="chapter-title">全下午议程时间轴（14:10 – 18:03）</h2>
+            <p class="chapter-kicker">AGENDA &amp; HARD NUMBERS</p>
+            <h2 class="chapter-title">全下午议程时间轴 &amp; 一眼看懂的高密数据墙</h2>
           </div>
         </div>
 
         <div class="timeline-grid">
-          <a href="#session-kosx" class="timeline-item">
+          <a href="#session-kosx" class="tl-card">
             <span class="tl-time">14:10 – 14:20</span>
-            <strong class="tl-title">开场与社群回顾</strong>
-            <span class="tl-meta">KOSX 运营团队 · 4 个月成绩单与前海基地规划</span>
+            <strong>开场回顾 · KOSX 4 个月成绩单</strong>
+            <p>564 人主群、5 城 7 场线下、25 位万粉成员、前海基地播客与企业培训计划</p>
           </a>
-          <a href="#session-defou" class="timeline-item">
+          <a href="#session-defou" class="tl-card">
             <span class="tl-time">14:20 – 14:58</span>
-            <strong class="tl-title">主题一：先有麻烦，才有产品</strong>
-            <span class="tl-meta">得否 · 24h 苹果独立站 + MarkX 实战与 Q&amp;A</span>
+            <strong>分享一 · 得否《先有麻烦，才有产品》</strong>
+            <p>24h 苹果独立站 + 4MB 开源 MarkX，拆透 PRD 11 连问、51 项沙盒测试与四步验收法</p>
           </a>
-          <div class="timeline-item timeline-break">
+          <div class="tl-card tl-interlude">
             <span class="tl-time">14:58 – 15:03</span>
-            <strong class="tl-title">全员大合影</strong>
-            <span class="tl-meta">口号「Build something real!」</span>
+            <strong>全员大合影</strong>
+            <p>全场齐喊口号 <code>Build something real!</code></p>
           </div>
-          <a href="#session-lou" class="timeline-item">
+          <a href="#session-lou" class="tl-card">
             <span class="tl-time">15:03 – 15:39</span>
-            <strong class="tl-title">主题二：AI 充值切入口与求职壁垒</strong>
-            <span class="tl-meta">娄哥（MYX喽）&amp; 妮娜（ADmall）+ 第一轮抽奖</span>
+            <strong>分享二 · 娄哥（MYX喽）&amp; ADmall</strong>
+            <p>破除「AI润色简历」幻觉，拆解 4 步行业研究法、面试官算账逻辑与商业配套</p>
           </a>
-          <div class="timeline-item timeline-break">
+          <div class="tl-card tl-interlude">
             <span class="tl-time">15:39 – 16:08</span>
-            <strong class="tl-title">茶歇 &amp; 苹果品尝社交</strong>
-            <span class="tl-meta">Konnect 免费咖啡 + 得否 3 箱河北苹果 + 现场集章</span>
+            <strong>茶歇 · 咖啡、苹果与现场集章</strong>
+            <p>Konnect 门票换咖啡、品尝得否从珠海带来的 3 箱河北邢台苹果、现场自由社交</p>
           </div>
-          <a href="#session-kim" class="timeline-item">
+          <a href="#session-kim" class="tl-card">
             <span class="tl-time">16:08 – 16:50</span>
-            <strong class="tl-title">主题三：Orbital 与上下文主权</strong>
-            <span class="tl-meta">Kim（莫须意欲之）· 泰勒流水线隐喻 + Q&amp;A + 二轮抽奖</span>
+            <strong>分享三 · Kim《Orbital 与上下文主权》</strong>
+            <p>从 1920 泰勒流水线与《初恋 50 次》推演上下文资产，拆解 87%→13% 跨模型无损交接</p>
           </a>
-          <a href="#roundtable" class="timeline-item">
+          <a href="#roundtable" class="tl-card">
             <span class="tl-time">16:51 – 17:52</span>
-            <strong class="tl-title">圆桌：真枪实弹的变现之路</strong>
-            <span class="tl-meta">Vegas 主持 × 黄佳伟 / 一博 / 扎克 / 薯条哥 + 特等奖</span>
+            <strong>圆桌 · 真枪实弹：从使用到变现走通的路</strong>
+            <p>Vegas 主持 × 四位背景迥异嘉宾，正面交锋辞职红线、赛道天花板、FOMO 焦虑与踩坑账本</p>
           </a>
-          <a href="#openmic" class="timeline-item">
+          <a href="#openmic" class="tl-card">
             <span class="tl-time">17:53 – 18:02</span>
-            <strong class="tl-title">自由麦（Open Mic）</strong>
-            <span class="tl-meta">逐风03（124:1 校招与代充利润）&amp; 王富贵（大二做「矿」）</span>
+            <strong>自由麦 · 逐风03 &amp; 王富贵</strong>
+            <p>124:1 校招实况、代充 12%–15% 利润与防跳单铁律；大二学生赴美拿 X Money 卡并开发「矿」</p>
           </a>
+        </div>
+
+        <div class="numbers-wall">
+          <div class="num-pill"><b>24 小时</b><span>得否苹果站从 PRD 到开售（含 51 项沙盒测试）</span></div>
+          <div class="num-pill"><b>172KB → 34KB</b><span>手机实测揪出 10 秒加载头图，压图配缓存解决</span></div>
+          <div class="num-pill"><b>87% → 13%</b><span>Orbital 跨模型交接剥离冗余工具输出，控在 60KB 内</span></div>
+          <div class="num-pill"><b>90% 用 AI / +10% 产出</b><span>Google 统计映射电力革命前 20 年，拐点在上下文流水线</span></div>
+          <div class="num-pill"><b>200 份 → &lt;10 份</b><span>企业单岗日收简历中真正定向匹配、有竞争力的比例</span></div>
+          <div class="num-pill"><b>1 天建站 · 1 万真实日活</b><span>薯条哥借《AI 代充拆解》爆文顺势做出撮合比价站</span></div>
+          <div class="num-pill"><b>124 : 1</b><span>逐风03 在 Boss 直聘投 AI 实习岗拿到 1 场面试的真实比例</span></div>
+          <div class="num-pill"><b>12% – 15%</b><span>AI 代充平均利润率，但售前答疑与售后配置极耗时间</span></div>
         </div>
       </section>
 
-      <!-- 01: KOSX Review -->
-      <section class="chapter" id="session-kosx" data-tags="all career money">
+      <!-- 01: KOSX Recap -->
+      <section class="chapter reveal" id="session-kosx" data-tags="all career money" data-title="01 KOSX 社群四个月复盘与前海基地规划">
         <div class="chapter-head">
           <span class="chapter-num">01</span>
           <div>
-            <p class="chapter-kicker">COMMUNITY RECAP</p>
-            <h2 class="chapter-title">开场回顾：KOSX 成立 4 个月的成绩单与前海基地</h2>
+            <p class="chapter-kicker">OPENING · COMMUNITY RECAP</p>
+            <h2 class="chapter-title">KOSX 四个月成绩单：从人才链接到全球 AI 实践者网络</h2>
           </div>
         </div>
 
-        <p class="chapter-intro">
-          KOSX 于今年 7 月 10 日起步，在链接企业与人才的基础上，定位为连接全球 AI 实践者的 <strong>AI 人才网络</strong>。核心班底包括创始人 <strong>Vegas（刘哥）</strong>、核心成员 <strong>Mike Lam</strong>、<strong>PEA</strong>、<strong>Eugenia</strong>，以及从社群孵化加入核心团队的 <strong>Jasper</strong>。
+        <p class="chapter-lead">
+          KOSX 于 7 月 10 日成立，核心定位是在链接企业与人才的基础上，连接全球各地的 AI 实践者。核心团队包括创始人 <strong>Vegas（刘哥）</strong>、早期成员 <strong>Mike Lam</strong>、<strong>PEA</strong>、<strong>Eugenia</strong>，以及从社群中成功转型孵化并加入核心班底的 <strong>Jasper</strong>。
         </p>
 
-        <div class="metric-strip">
-          <div class="metric-box">
-            <div class="metric-val">564 人</div>
-            <div class="metric-desc">微信主群成员规模</div>
+        <div class="split-grid">
+          <div class="card">
+            <span class="card-kicker">MILESTONES · 4 个月实打实数据</span>
+            <h3>线下 5 城 7 场 + X 平台 80 万+ 影响力</h3>
+            <ul class="detail-list">
+              <li><strong>社群体量</strong>：微信主群成员达 <strong>564 人</strong>；X 平台累计制作发布 <strong>14 期线上播客</strong>（覆盖 AI 实战、职业发展等议题）。</li>
+              <li><strong>KOSX 万粉计划</strong>：联合华东区主理人 <strong>陈大黄</strong> 共同推进，持续追踪成员公开账号涨粉——已有 <strong>25 位成员 X 粉丝破万</strong>，追踪账号总粉丝量 <strong>80 万+</strong>。</li>
+              <li><strong>5 城 7 场落地轨迹</strong>：深圳 2 场、杭州 2 场、北京 1 场、上海 1 场、香港 1 场：
+                <ul class="sub-list">
+                  <li><code>8/8 深圳华强北</code>：实地走访档口体验 AI 硬件；</li>
+                  <li><code>8/14 杭州西湖</code>：首场正式线下见面讨论会；</li>
+                  <li><code>9/18 北京</code>：Vegas &amp; Mike 与华北伙伴面对面交流；</li>
+                  <li><code>9/19 上海</code>：联合社群成员 <strong>Serena</strong> 举办 AI 视频与自媒体 Workshop；</li>
+                  <li><code>10/8 香港</code>：成员 <strong>Irene</strong> 代表 KOSX 出席香港 AWS 企业圆桌，与企业/IT 高管共议 AI 落地与整合顾问分工；</li>
+                  <li><code>10/25 杭州</code>：青年激励计划 <strong>安寻</strong> 面向入门者与学生举办 AI 个人网站与知识库工作坊。</li>
+                </ul>
+              </li>
+              <li><strong>品牌与社群文化</strong>：组织 3 支学生队伍出战深圳科技金融黑客松；举办海报征集、健身打卡月；推出官网及 T 恤、帽子、水杯、联名手机壳等周边与独立 IP。</li>
+            </ul>
           </div>
-          <div class="metric-box">
-            <div class="metric-val">25 位 / 80万+</div>
-            <div class="metric-desc">万粉计划（联合华东主理人陈大黄）X 破万粉成员 / 追踪总粉丝</div>
-          </div>
-          <div class="metric-box">
-            <div class="metric-val">5 城 7 场</div>
-            <div class="metric-desc">深圳×2、杭州×2、北京×1、上海×1、香港×1</div>
-          </div>
-          <div class="metric-box">
-            <div class="metric-val">14 期播客</div>
-            <div class="metric-desc">X 线上播客（AI实战、职业发展等）</div>
-          </div>
-        </div>
 
-        <div class="two-col-cards">
-          <div class="paper-card">
-            <h3>过往 4 个月关键足迹</h3>
-            <ul class="clean-list">
-              <li><strong>8/8 深圳华强北</strong>：首次线下走访档口，实地体验 AI 硬件。</li>
-              <li><strong>8/14 杭州西湖</strong>：首场正式线下见面讨论会。</li>
-              <li><strong>9/18 北京</strong>：Vegas 与 Mike 赴京与华北朋友面对面交流。</li>
-              <li><strong>9/19 上海</strong>：联合社群成员 <strong>Serena</strong> 举办 AI 视频与自媒体 Workshop。</li>
-              <li><strong>10/8 香港</strong>：成员 <strong>Irene</strong> 代表 KOSX 参加香港 AWS 企业圆桌会议，与企业/IT 高管探讨 AI 落地与顾问分工。</li>
-              <li><strong>10/25 杭州</strong>：青年激励计划 <strong>安寻</strong> 面向入门者与学生举办 AI 个人网站与知识库工作坊。</li>
-              <li><strong>线上与竞赛</strong>：海报征集、健身打卡月（月底收官）、组织 3 支学生队伍参加深圳科技金融黑客松；已上线官网并推出 T 恤、帽子、水杯、联名手机壳及独立 IP。</li>
-            </ul>
-          </div>
-          <div class="paper-card paper-card-dark">
-            <h3>前海 Konnect 基地后续规划</h3>
-            <ul class="clean-list">
-              <li><strong>每月 2 期深度访谈与播客</strong>：在 Konnect 场地固定录制，邀请企业高管及深耕行业的朋友聊 AI 如何改变工作习惯，并同步展示社群成员的公开作品与项目案例。</li>
-              <li><strong>走进高校与企业</strong>：开展更大规模主题峰会、小型圆桌及企业 AI 转型培训。</li>
-              <li><strong>小程序与国内矩阵</strong>：即将上线 KOSX 小程序完善入群申请与审核流程；全面开启国内自媒体号矩阵。</li>
-            </ul>
+          <div class="card card-forest">
+            <span class="card-kicker">ROADMAP · 前海 Konnect 基地启航</span>
+            <h3>有了固定阵地后，接下来做四件事</h3>
+            <div class="roadmap-steps">
+              <div class="rm-step">
+                <b>01</b>
+                <div>
+                  <strong>每月 2 期深度访谈与播客</strong>
+                  <p>在 Konnect 场地常态化录制，邀请企业高管与各行业深耕者聊 AI 如何重塑工作流与认知，并同步对外展示社群成员愿公开的作品与项目案例。</p>
+                </div>
+              </div>
+              <div class="rm-step">
+                <b>02</b>
+                <div>
+                  <strong>更大规模峰会与企业/高校联动</strong>
+                  <p>举办垂直主题峰会与小型圆桌，走进高校与企业开展 AI 培训及企业 AI 转型落地项目。</p>
+                </div>
+              </div>
+              <div class="rm-step">
+                <b>03</b>
+                <div>
+                  <strong>上线 KOSX 专属小程序</strong>
+                  <p>承接成员规模扩张，标准化入群申请、审核与社群规则引导，让新成员更快融入。</p>
+                </div>
+              </div>
+              <div class="rm-step">
+                <b>04</b>
+                <div>
+                  <strong>国内自媒体矩阵全面开启</strong>
+                  <p>在保持 X 主战场影响力的同时，把社群里好玩、硬核的实践内容同步沉淀到国内各平台。</p>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- 02: Defou -->
-      <section class="chapter" id="session-defou" data-tags="all product money">
+      <!-- 02: Defou Deep Dive -->
+      <section class="chapter reveal" id="session-defou" data-tags="all product money" data-title="02 得否：先有麻烦，才有产品（苹果站与 MarkX 全链路拆解）">
         <div class="chapter-head">
           <span class="chapter-num">02</span>
           <div>
-            <p class="chapter-kicker">KEYNOTE 01 · 得否（得否科技创始人）</p>
-            <h2 class="chapter-title">《先有麻烦，才有产品》：一箱苹果、一篇长文，两次 AI 开发实战</h2>
+            <p class="chapter-kicker">KEYNOTE 01 · 得否（王得否 · 得否科技创始人）</p>
+            <h2 class="chapter-title">《先有麻烦，才有产品》：文科生用 AI 跑通两个真实产品的全链路拆解</h2>
           </div>
         </div>
 
-        <div class="speaker-banner">
-          <div>
-            <strong>嘉宾背景</strong>：新闻学出身，做了十多年市场与运营（曾在搜狐新闻实习），2024 年因太太去澳门高校工作从广州搬到珠海，现居珠海做企业 AI 咨询与培训。现场专程带来 <strong>3 箱河北邢台太行深处苹果</strong> 请全场品尝。
+        <div class="speaker-strip">
+          <div class="speaker-bio">
+            <strong>为什么他的分享对非技术人极有参考价值？</strong>
+            新闻学出身，做了 10 多年市场和运营（最早在搜狐新闻实习），2024 年因太太去澳门高校工作移居珠海，目前在珠海做企业 AI 咨询与培训。以前在公司做运营提需求，经常被产品经理大刀一顿砍、到了技术那里被一句「没用，不做」打回，曾气得想<em>「如果我会写代码，还要你们干什么？」</em>——如今这句话变成现实：以前创业养技术、产品、UI 一个月动辄几十万人力成本，现在每月几千块用最好的 AI 模型就能自己跑通最小商业验证。
           </div>
-          <div class="banner-links">
+          <div class="chip-row">
             <a href="https://apple.defou.ai" target="_blank" rel="noopener noreferrer" class="chip-link">apple.defou.ai ↗</a>
             <a href="https://markx.defou.ai" target="_blank" rel="noopener noreferrer" class="chip-link">markx.defou.ai ↗</a>
             <a href="https://github.com/wangdefou-dev/MarkX" target="_blank" rel="noopener noreferrer" class="chip-link">GitHub · MarkX ↗</a>
+            <span class="chip-static">课件：先有麻烦，才有产品 - KOSX 分享.pdf</span>
           </div>
         </div>
 
-        <div class="case-block">
-          <div class="case-header">
-            <span class="case-badge">案例一</span>
-            <h3>太行深处苹果站：不到 24 小时从 PRD 到正式开售</h3>
+        <!-- Case 1: Apple Store -->
+        <div class="deep-panel">
+          <div class="panel-top">
+            <span class="badge-solid">案例一深拆</span>
+            <h3>太行深处苹果站：不到 24 小时上线一个能真实收钱、发货、退款的独立站</h3>
           </div>
-          <p>
-            连续 10 年买老家河北邢台朋友家果园（几百棵树、年产几万斤）的苹果送朋友和客户。今年送+卖合计 <strong>200 多箱</strong>（线上卖出 50 箱含两单苹果醋，线下送 100 多箱），靠 Excel 对表格、微信转发实在太麻烦，在珠海前山河边遛狗时决定自己用 AI 做一个下单网站。
+          <p class="panel-lead">
+            <strong>真实痛点</strong>：连续 10 年买老家河北邢台朋友家果园（一整座小山头、几百棵树、年产几万斤）的苹果送同事、客户和朋友。今年在 X 上互动多，送加卖一共 <strong>200 多箱</strong>（线上卖出 50 箱含两单苹果醋，线下送 100 多箱），靠 Excel 表格收地址、微信来回转、手工查物流和算运费彻底崩了。于是某晚在珠海前山河边遛狗时起念，回家直接开工。
           </p>
 
-          <div class="mini-timeline">
-            <div><span>10/21 22:36</span>把 PRD 交给 Codex，约 <strong>40 分钟</strong> 本地跑通首版</div>
-            <div><span>当晚</span>首版能跑但上线清单未完成，先关电脑睡觉</div>
-            <div><span>10/22 清晨</span>继续配置授权与 Stripe 支付，沙盒全跑通</div>
-            <div><span>10/22 18:00</span>清掉测试数据、录入真实库存正式开售（有效耗时约 11h20m）</div>
+          <div class="step-ribbon">
+            <div><small>10/21 22:36</small><strong>PRD 交 Codex</strong><span>约 40 分钟本地跑通第一版</span></div>
+            <div><small>当晚</small><strong>先睡觉不硬扛</strong><span>首版能跑但上线清单未完成</span></div>
+            <div><small>10/22 清晨</small><strong>沙盒测支付与风控</strong><span>把 5 类支付异常全部跑穿</span></div>
+            <div><small>10/22 18:00</small><strong>正式开售</strong><span>清掉测试数据录入真实库存（有效约 11h20m）</span></div>
           </div>
 
-          <div class="lessons-grid">
-            <article class="lesson-card">
-              <span class="lesson-idx">01 / 写代码前</span>
-              <h4>让 Claude 先问我 11 个边界问题</h4>
-              <p>提示词要求「有不清楚的先列出来一个一个问我，问完再更新文档，顺便按成本算利润」。AI 追问出<strong>偏远地区发不发、认领果树何时截止、坏果怎么赔、发票谁来开</strong>等 11 个关键问题，写代码前答最便宜。</p>
+          <h4 class="sub-heading">人机协作 6 步真实踩坑与解法（按时间顺序还原）</h4>
+          <div class="step-cards">
+            <article class="step-card">
+              <div class="step-tag">STEP 01 · 写代码前先算账</div>
+              <h5>让 Claude 反问 11 个边界问题</h5>
+              <p>因为不是专业 PM，写 PRD 必然漏细节。他给 Claude 的指令是：<strong>「有不清楚的先列出来一个一个问我，问完再更新文档；顺便按成本帮我算清每个商品的利润。」</strong>AI 当场抛回 11 个追问——偏远地区发不发？认领果树何时截止？生鲜坏果按个赔还是按斤赔？发票谁来开？<strong>「这些问题迟早要答，写代码前答最便宜。」</strong></p>
             </article>
-            <article class="lesson-card">
-              <span class="lesson-idx">02 / 锁死技术栈</span>
-              <h4>第一轮跑偏两次，当场打回</h4>
-              <p>AI 一开始想套现成建站模板（甚至一度要求登录 ChatGPT 才能访问），也没按文档走。得否直接纠偏并强制锁定：<code>Astro + React + Cloudflare Workers / D1 / KV / R2 / Turnstile / Access</code>。</p>
+            <article class="step-card">
+              <div class="step-tag">STEP 02 · 第一轮紧盯纠偏</div>
+              <h5>打回 AI 两次跑偏，锁死 Cloudflare 轻量栈</h5>
+              <p>第一轮 Codex 两次跑偏：① 想偷懒套现成建站模板（默认内置站甚至要求访客登录 ChatGPT 账号）；② 没按文档要求选型。得否当场打回，强制锁定零服务器运维架构：<code>Astro + React + Cloudflare Workers / D1（订单） / KV（缓存） / R2（图片） / Turnstile（防刷单） / Access（后台保护）</code>。</p>
             </article>
-            <article class="lesson-card">
-              <span class="lesson-idx">03 / 支付与风控</span>
-              <h4>沙盒测试从 12 项一路加到 51 项</h4>
-              <p>早期 Stripe 网页端扫码支付宝掉单率高达一半，后改为手机端直接拉起支付宝 App。沙盒跑完重复通知幂等、超时释放库存、部分/全额退款等 51 项测试；AI 规则检查还揪出「售后赔付未设上限」的亏损漏洞。</p>
+            <article class="step-card">
+              <div class="step-tag">STEP 03 · 涉及钱必测沙盒</div>
+              <h5>支付宝 50% 掉单坑 &amp; 测试从 12 项加到 51 项</h5>
+              <p>上线首日后台一看<strong>一半订单支付失败</strong>——原因是在手机网页端走 Stripe 支付宝扫码要截图再切 App 扫，极易失败；排查后改为直接唤起手机支付宝客户端。沙盒一口气补齐 <strong>51 项测试</strong>（重复通知不重发、超时不付自动释库存、部分/全额退款、偏远运费），AI 检查规则时还揪出致命漏洞：<strong>售后赔付没设上限，极端情况赔得比卖得还多。</strong></p>
             </article>
-            <article class="lesson-card">
-              <span class="lesson-idx">04 / 真实闭环</span>
-              <h4>测试全过，但「明天要发货」点不开地址</h4>
-              <p>从「明天要打包发货的人」视角过一遍后台，发现订单详情缺收件人、电话、地址与物流单号入口。补全并接入快递 100 接口（200 个单号刚好够用）；拒绝第三方中转推送，改用 <strong>Telegram 机器人</strong> 每天 9 点发脱敏日报。</p>
+            <article class="step-card">
+              <div class="step-tag">STEP 04 · 真实角色走查</div>
+              <h5>「明天要发货的人」视角揪出后台盲区</h5>
+              <p>所有自动化测试全过，但真要打包发货时才发现：后台订单详情居然没显示收件人、电话、地址和物流单号！他补齐字段并接入<strong>快递 100 接口</strong>（200 个单号刚好够用）；更关键的是在隐私上坚决说不——拒绝 AI 推荐的第三方中转推送方案，换成 <strong>Telegram 机器人</strong> 付款提醒 + 每日 9 点发汇总日报，且通知里绝不带买家姓名、电话和地址。</p>
             </article>
-            <article class="lesson-card">
-              <span class="lesson-idx">05 / 做减法</span>
-              <h4>手机端稀碎，砍到只留两条路</h4>
-              <p>第一版照搬电脑端在手机上「稀碎」，最终大刀砍到只剩<strong>「买苹果（礼盒装/家庭装）」「认领果树」</strong>两个核心按钮，金额和付款钉在屏幕底部，贺卡和发票折叠成选填。</p>
+            <article class="step-card">
+              <div class="step-tag">STEP 05 · 砍功能比加功能难</div>
+              <h5>手机端太碎，砍到只留两条路</h5>
+              <p>全在电脑端开发完，一到手机端打开「稀碎啊，太烂了！」——导航一堆、表单拉很长、付款按钮翻好几屏才看到。果断推倒重做，手机端只留<strong>「买苹果（礼盒装/家庭装）」「认领果树」</strong>两个按钮，地址集中填，金额和付款钉在底部，贺卡和发票折叠成选填。</p>
             </article>
-            <article class="lesson-card">
-              <span class="lesson-idx">06 / 性能验收</span>
-              <h4>一张头图等近 10 秒，手机实测才发现</h4>
-              <p>上线前务必用自己手机打开一次：头图未配缓存加载近 10 秒，通过压缩图片（<code>172KB → 34KB</code>，商品小图约 <code>2KB</code>）+ 长期缓存解决。</p>
+            <article class="step-card">
+              <div class="step-tag">STEP 06 · 性能与下线闭环</div>
+              <h5>手机实测揪出 10 秒头图 &amp; 顺应节气下线</h5>
+              <p>用自己手机实测发现一张头图要等近 10 秒，压缩图片（<code>172KB → 34KB</code>，商品小图约 <code>2KB</code>）并配长期缓存。同时尊重农产品客观规律：霜降采摘后只卖 10 月底到 11 月底这一个月口感巅峰期，到期自动下线，明年 10 月再开。</p>
             </article>
           </div>
         </div>
 
-        <div class="case-block">
-          <div class="case-header">
-            <span class="case-badge case-badge-alt">案例二</span>
-            <h3>MarkX：同一套验收思路，把 X 长文与公众号文章完整留住</h3>
+        <!-- Case 2: MarkX -->
+        <div class="deep-panel">
+          <div class="panel-top">
+            <span class="badge-solid badge-vermilion">案例二深拆</span>
+            <h3>MarkX（4MB Mac 开源工具 + 在线版）：存完成 ≠ 存完整</h3>
           </div>
-          <p>
-            针对刷 X 收藏长文教程时「图存进单独文件夹、视频要另处理、重开时图文对不上」的痛点，做出仅约 <strong>4MB 的 Mac 开源客户端</strong>（现已衍生支持 X 长文和微信公众号文章的极简在线版）。导出标准 Markdown，图片支持本地引用或自动上传 Cloudflare R2 图床（10TB 存储）。
+          <p class="panel-lead">
+            <strong>真实痛点</strong>：刷 X 看到高价值长文教程想收藏，市面付费插件要么只留纯文字把图片扔进单独文件夹，要么视频要另处理，回头读到「看下图」时早就图不对文。最初用 Python 写了单篇脚本，迭代成仅 <strong>4MB 的 Mac 开源客户端</strong>（复用了浏览器缓存，支持单篇/整博主批量导出 Markdown，图片支持本地嵌入或自动传 Cloudflare R2 10TB 图床，右侧自带详情页直播视频并可一键丢给本地工具二次分析），随后又做了极简在线版，<strong>同时支持 X 长文和微信公众号文章</strong>。
           </p>
-          <div class="callout-strip">
-            <strong>拿同一篇含 10 张图、1 个视频的教程对照原文 4 步验收：</strong>
-            <span>① 图有没有少（数清 10 张）</span>
-            <span>② 位置对不对（「看下图」后面必须是那张图，防懒加载存早了）</span>
-            <span>③ 视频能不能直接播</span>
-            <span>④ 本地 Markdown 与媒体路径能否正常打开</span>
+
+          <div class="verify-box">
+            <h4>同一套「三版本对照 × 四步回归验收法」</h4>
+            <p>MarkX 开发踩了两个高频隐蔽坑：<strong>① 存早了</strong>（正文先加载完，图片还在懒加载导致少图）；<strong>② 位置错了</strong>（10 张图都下载了，但没插回原文「看下图」对应段落）。每次 AI 改完代码，必须拿<strong>同一篇含 10 张图、1 个视频的教程</strong>，在 <code>X 原文</code> / <code>MarkX 阅读页</code> / <code>本地 Markdown</code> 三个版本间逐一对照：</p>
+            <div class="verify-steps">
+              <span><b>01</b> 数清图片总数（10 张一一对应，一张不能少）</span>
+              <span><b>02</b> 沿原文顺序核对位置（「看下图」后面必须是那张图）</span>
+              <span><b>03</b> 在工具内直接点击测试视频能否正常播放</span>
+              <span><b>04</b> 打开导出的本地 Markdown，确认图片与视频相对/图床路径无断链</span>
+            </div>
           </div>
         </div>
 
-        <!-- Copyable Prompt Template -->
-        <div class="prompt-box">
-          <div class="prompt-head">
+        <!-- Prompt Template & 5 Rules -->
+        <div class="prompt-panel">
+          <div class="prompt-top">
             <div>
-              <span class="prompt-kicker">READY-TO-USE TEMPLATE · 课件第 19 页</span>
-              <h4>得否的「向 AI 提需求」三句话公式</h4>
+              <span class="prompt-kicker">COPYABLE FRAMEWORK · 课件第 19–20 页</span>
+              <h4>得否的「向 AI 交代任务」三句话万能模板</h4>
             </div>
-            <button type="button" class="copy-btn" data-copy-target="defouPromptText">复制模板</button>
+            <button type="button" class="btn-copy" data-copy-target="defouPrompt">一键复制模板</button>
           </div>
-          <pre class="prompt-code" id="defouPromptText">我在做 [某件具体的事] 时，卡在了 [具体卡点/痛点]。
-先用 [一个具体的真实样本，如：有10张图、1个视频的教程] 这个例子，跑通 [起点动作] 到 [终点交付物]。
-做完以后，我会检查 [具体的验收标准1、2、3]。</pre>
-          <div class="rules-bar">
-            <strong>五条开发铁律：</strong>
-            <span>1. 先把问题想清楚再让 AI 动手</span>
-            <span>2. 盯住第一轮输出，跑偏当场拉回</span>
-            <span>3. 钱和权限先在沙盒跑完异常</span>
-            <span>4. 存完成不等于存完整，拿真实样本验收</span>
-            <span>5. 砍功能比加功能难，真正重要的决定（留哪两个按钮/后台看什么/是否过第三方/何时开卖）没有一个是 AI 替你做的</span>
+          <pre class="prompt-pre" id="defouPrompt">我在做 [具体场景/任务] 时，卡在了 [具体卡点/麻烦]。
+先用 [一个真实的样本，例：这篇有 10 张图、1 个视频的教程] 这个例子，跑通 [起点] 到 [终点]。
+做完以后，我会检查 [可量化的验收标准 1、2、3]。</pre>
+          <div class="five-rules">
+            <div class="rule-pill"><b>01</b> 先把问题想清楚，再让 AI 动手</div>
+            <div class="rule-pill"><b>02</b> 盯住第一轮输出，跑偏当场拉回</div>
+            <div class="rule-pill"><b>03</b> 钱和权限的环节，先在沙盒把异常跑完</div>
+            <div class="rule-pill"><b>04</b> 用真实样本验收，存完成不等于存完整</div>
+            <div class="rule-pill rule-pill-accent"><b>05</b> 砍功能比加功能难：留哪俩按钮、后台看啥数据、订单过不过第三方、何时开卖——<strong>没有一样是 AI 替你决定的</strong></div>
           </div>
         </div>
 
-        <!-- Q&A Accordion -->
-        <div class="qa-section">
-          <h3 class="qa-heading">现场 Q&amp;A 精华（点击展开）</h3>
-          <details class="qa-item">
-            <summary>Q1（赣南脐橙滞销案例）：农产品发朋友圈/独立站还是做抖音商城？</summary>
+        <!-- Q&A -->
+        <div class="qa-wrap">
+          <h3 class="qa-title">得否现场 4 组深度 Q&amp;A（逐字稿还原）</h3>
+          <details class="qa-item" open>
+            <summary>Q1（赣南脐橙几吨滞销，铺了 10 个小红书/抖音号效果差）：水果到底该卖给谁、怎么卖？</summary>
             <div class="qa-body">
-              大宗水果产量太大，自媒体和独立站主要做<strong>品宣 + 承接熟人复购与转介绍送礼</strong>（比如杭州朋友买了两棵树送客户后客户直接签单）。单箱从河北寄深圳邮费就 30 多元，如果想做高溢价必须包装成<strong>强送礼属性的大果/硬包装礼盒</strong>（一斤一个的大苹果）；真要走大批量只能对接大型收购商、商超连锁或果汁厂。
+              <p><strong>核心拆解</strong>：大宗水果产量极大，靠个人自媒体和独立站根本消化不了几吨货，更多是做<strong>品宣 + 承接熟人复购与客户送礼</strong>（比如杭州朋友认领果树寄给客户，客户吃爽后直接签单）。</p>
+              <p><strong>两条出路二选一</strong>：① <em>要做高溢价</em>：不能拼低价（河北寄深圳光邮费就 30 多元/箱，普通走量根本不赚钱），必须挑选特大果（如一斤一个）做硬包装礼品装，卖的是「送礼面子」而不是「日常口粮」；② <em>真要走大批量</em>：只能找商超连锁、大型收购商或果汁厂，整车压低单箱物流成本才能让果农多赚钱。</p>
             </div>
           </details>
           <details class="qa-item">
-            <summary>Q2（有品类无品牌）：河北苹果要不要花钱打品牌？</summary>
+            <summary>Q2（有品类无品牌）：河北苹果知名度不如山东/陕西，要不要砸钱做品牌？</summary>
             <div class="qa-body">
-              农产品天生毛利薄（一斤赚几毛到一两块钱），前期砸广告打品牌卖多少吨都覆盖不了宣发成本，只能靠过硬品质和熟人口碑慢慢积累认知（就像今天现场以前不怎么吃苹果的南方朋友吃完后养成每天吃一个的习惯）。
+              农产品天生毛利极薄（一斤只赚几毛到一两元，赚两元已算很黑），前期砸推广费打品牌，卖多少吨都覆盖不了宣发成本，账算不过来。现实打法是用过硬口感让身边人先吃上（比如很多平时不爱吃苹果的南方朋友吃过后养成每晚吃一个的习惯），靠真实口碑慢慢滚雪球。
             </div>
           </details>
           <details class="qa-item">
-            <summary>Q3（多 Agent 协作）：Claude 写 PRD + Codex 写代码怎么配合？</summary>
+            <summary>Q3（多 Agent 协作）：Claude 和 Codex 两个 Agent 你是怎么配合的？</summary>
             <div class="qa-body">
-              早期用 Claude 写完 PRD Markdown 丢给 Codex 执行；但现在更倾向<strong>只用自己能拿到的最强单个模型一路干完</strong>——「多模型来回协调交接非常耗时，我宁愿为单个贵模型浪费的 Token 买单，把省下来的时间拿去挖掘真实需求和解决用户问题」。
+              早期因为账号限制，用 Claude 写完 PRD Markdown 文件丢给 Codex 去执行。但现在非常明确：<strong>宁愿只用自己能拿到的最好的单个模型一路干完，不喜欢多模型来回配合。</strong>「即使单个贵模型有浪费，我愿意为这个钱买单，因为在多个模型之间协调交接花的时间太不划算——省下来的时间该拿去挖用户需求。」
             </div>
           </details>
           <details class="qa-item">
-            <summary>Q4（零技术背景与文科生）：为什么做网页不做小程序？怎么算跑通？</summary>
+            <summary>Q4（零技术背景）：为什么用网页不做小程序？什么时候算「完整产品」？</summary>
             <div class="qa-body">
-              没有哪个产品第一天是完美的，能下单、能付款、不掉单就是跑通。小程序接微信支付和接口审核流程太重，独立站 1 天就能上线验证「到底有没有人买」。得否提到当年在运营岗提需求被产品经理砍、被技术说「没用不做」，当时气得想「如果我会写代码还要你们干什么」——AI 让文科生现在能直接用几千块/月的工具成本，验证以前一个月几十万人力成本才能试的商业模式。
+              ① <strong>别追求第一天完美</strong>：没有哪个专业开发敢说上线没 Bug，甚至退款功能都是有朋友问「没寄出我要退款」才临时补的——只要核心闭环（下单、收款）跑通就先上线，让真实用户帮你测；② <strong>用最小开发成本验证需求</strong>：小程序接微信支付和审核太重，独立站 1 天上线验证「有没有人愿意付钱」最快。
             </div>
           </details>
         </div>
       </section>
 
-      <!-- 03: Lou Ge & ADmall -->
-      <section class="chapter" id="session-lou" data-tags="all career money">
+      <!-- 03: Lou Ge Deep Dive -->
+      <section class="chapter reveal" id="session-lou" data-tags="all career money" data-title="03 娄哥（MYX喽）：从 AI 充值切入求职壁垒、行业深挖与识人逻辑">
         <div class="chapter-head">
           <span class="chapter-num">03</span>
           <div>
             <p class="chapter-kicker">KEYNOTE 02 · 娄哥（MYX喽｜AI支付出海）&amp; 妮娜（ADmall）</p>
-            <h2 class="chapter-title">从「AI 充值」切入求职壁垒、行业深挖与商业配套</h2>
+            <h2 class="chapter-title">打破 AI 简历同质化：把一件小事挖到「一万米深」的求职与入行方法论</h2>
           </div>
         </div>
 
-        <div class="two-col-cards">
-          <div class="paper-card">
-            <h3>求职与个人竞争力的三个认知反转</h3>
-            <ul class="clean-list">
-              <li><strong>AI 润色简历已不再是壁垒</strong>：所有人都在用 ChatGPT/Claude 对照 JD 润色简历时，它只是一张及格线。</li>
-              <li><strong>把 AI 当「教练」而不是「代笔」</strong>：让大模型不断反问、追问你过往做对与做错的细节，把干瘪的一句话经历（比如做过 X 账号、卖过 AI 充值）打磨成<strong>有来龙去脉、体现商业闭环理解的项目经历</strong>。</li>
-              <li><strong>个人简历网站怎么写才有效</strong>：写清「你具体怎么做的、你对这个行业的理解是什么」，远比单纯贴一个「完成 200 万 GMV」更能打动面试官与投资人。</li>
-              <li><strong>把一件小事做到一万米深</strong>：不要平行浅尝辄止做 100 件、1000 件事；从 AI 充值这件小事拆透上游供应、虚拟卡开卡费（$10–$30）与充值手续费（1%–2%）、获客与风控，本身就是极硬的行业洞察。</li>
-              <li><strong>AI 给你的不是你的能力</strong>：你必须与 AI 多轮碰撞后形成自己的独立判断，那才是真正属于你的能力。</li>
-            </ul>
+        <p class="chapter-lead">
+          这场分享虽以「学生如何利用 AI 求职」为题，但娄哥直接跳出了教人写简历提示词的浅层套路——以自己深耕的「AI 充值 / 跨境虚拟卡」业务与真实面试官视角，拆解了<strong>在 AI 抹平基础表达能力之后，一个人到底靠什么建立不可替代的竞争力</strong>。
+        </p>
+
+        <div class="pillar-grid">
+          <article class="pillar-card">
+            <span class="pillar-num">核心观点 01</span>
+            <h3>AI 润色简历已是标配，不再是竞争力</h3>
+            <p>所有同水平竞争者都会把简历和 JD 丢给 ChatGPT/Claude 润色。真正拉开差距的，是<strong>把大模型当成「苏格拉底式教练」</strong>——让它不断反问、追问你过往经历中做对的、做错的和空缺的环节，把干瘪的一句话业余经历（如做过 X 账号、做过 AI 充值）打磨成有完整来龙去脉与行业认知的项目经历。</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">核心观点 02</span>
+            <h3>个人简历网站：写透理解，远胜堆砌 GMV</h3>
+            <p>越来越多同学会用 AI 做炫酷的个人网站，但如果内容空洞，懂业务的 HR 或面试官一眼就会 Pass。<strong>在个人网站上讲清楚「具体怎么做的、遇到什么阻力、对所处行业有什么判断」</strong>，比单独甩一句「一年完成 200 万营收」饱满有力得多。</p>
+          </article>
+          <article class="pillar-card">
+            <span class="pillar-num">核心观点 03</span>
+            <h3>一万米深 &gt; 平行做 100 件浅事</h3>
+            <p>不要轻视当下做的任何一件小事。拿「AI 充值」切入：你只是找上游加价转卖，还是搞懂了整条跨境支付链路（虚拟卡开卡费 $10–$30、充值手续费 1%–2%、风控、获客 ROI）？<strong>把一件小事挖穿一万米深，本身就是进入整个行业的最佳入口。</strong></p>
+          </article>
+        </div>
+
+        <div class="split-grid">
+          <div class="card">
+            <span class="card-kicker">CASE STUDY · 2015 年入行「长投学堂」完整拆解</span>
+            <h3>如何从零研究一个陌生新行业并拿下 Offer？</h3>
+            <p class="muted-text">面对现场同学提问「怎么分析一个新方向能不能做？AI 给的数据不准怎么办？」，娄哥完整复盘了自己毕业第一份求职的 4 步实操：</p>
+            <ol class="numbered-steps">
+              <li><strong>先盘自身基因</strong>：拆解性格与能力长板——喜欢分析数据 + 喜欢卖货 + 本科做过中小学英语辅导 → 锁定教育大类。</li>
+              <li><strong>捕捉商业投放信号</strong>：投 K12 碰壁后，在日常刷公众号时敏锐发现同一号主连续接了两次「理财教育」广告，顺着广告主挖出垂直细分赛道。</li>
+              <li><strong>竞品矩阵横向对比</strong>：拉出全行业同级别玩家（利哥理财、简七理财、微秒商学院、长投学堂），摸清人数规模、融资轮次与获客手段。</li>
+              <li><strong>花 1 个月亲自付费「卧底体验」</strong>：把每家公司的引流课全买一遍，亲测拆出黑马的漏斗逻辑——<em>公众号投广告 → 9.9 元引流进微信社群 → 14 天集中转化</em>，估算转化率与销售额确认是黑马后，针对性包装经历直接拿下 Offer。</li>
+            </ol>
+            <blockquote class="inline-quote">「公开数据和 AI 给的数据都只是判断的一个维度，真想进一家公司，必须把它的产品和所有同行产品亲手体验透。」</blockquote>
           </div>
 
-          <div class="paper-card">
-            <h3>实战拆解：面试官视角 &amp; 入行研究法</h3>
-            <ul class="clean-list">
-              <li><strong>真实面试淘汰案例</strong>：一位做 U 卡投放的候选人汇报了亮眼增长数据，娄哥按行业手续费一算发现净亏损，追问为何连做半年，对方答「反正我烧的是老板的钱，完成工作就行」——当场 Pass。</li>
-              <li><strong>识人用「快进赛马」</strong>：软素质与 Ownership 一两小时面试很容易伪装，团队策略是同一岗位进 3 个人赛马，日常协作中谁主动扛事两天就现形；预算有限时更偏向招 3 年以内新人，配齐 GPT/Claude 工具链带出 5–10 年员工的产出。</li>
-              <li><strong>Boss 直聘小号实测</strong>：用 GPT 控求职小号测回复率，精心写长话术反而不如极简 <code>Say Hi</code>；HR 不回时发一句「你是被开了吗？」回复率奇高；海投 200 份里真正针对岗位定向精修的有竞争力简历不到 10 份。</li>
-              <li><strong>2015 年入行「长投学堂」四步法</strong>：盘清自身长板（数据分析 + 卖货）→ 在公众号广告投放中敏锐发现「理财教育」黑马赛道 → 盘清竞品矩阵（利哥/简七/微秒/长投）→ 花一个月亲自付费买各家引流产品，算清「9.9 元进群 14 天转化」账本后投简历拿 Offer。</li>
+          <div class="card">
+            <span class="card-kicker">INTERVIEWER VIEW · 招聘与过简历关实战真相</span>
+            <h3>面试官怎么筛人 &amp; 简历怎么过第一关？</h3>
+            <ul class="detail-list">
+              <li><strong>写什么就当场考什么</strong>：简历写「英语口语流利」直接让你做英文自我介绍，没准备的人当场卡壳；项目亮点必追问<strong>「是从 0 到 1 还是从 1 到 10？中间阻力怎么破？」</strong></li>
+              <li><strong>真实淘汰案例（算清商业账）</strong>：面过一位 U 卡同行，展示了一堆亮眼推广数据，娄哥按开卡费+手续费一算发现净亏损，追问为何连做半年，对方脱口而出「我烧的是老板的钱，完成工作就行」——当场 Pass。<em>「真诚很重要，但不能没有商业底线意识。」</em></li>
+              <li><strong>识别软素质与 Ownership 的策略——「快进赛马」</strong>：一两小时面试里软素质很容易伪装（尤其产品与商业化岗位），但随着深挖追问伪装会迅速剥落；团队直接同一岗位进 3 人实战赛马，日常协作中谁主动扛事两天见分晓。</li>
+              <li><strong>过简历关实测（Boss 直聘小号实验）</strong>：企业单岗日收 200 份简历，真正有竞争力的不到 10 份；用 GPT 控小号实测发现，<strong>极简 <code>Say Hi</code> 回复率高于长篇模板</strong>，HR 不回时幽默追问「你是被开了吗？」破冰率极高；最核心是用 Agent 针对每家目标岗位做<strong>定向精修简历</strong>，别拿社团无关经历海投。</li>
+              <li><strong>团队用人新趋势</strong>：预算有限时优先招 3 年以内新人/应届生，配齐 GPT + Claude 工具链，直接往 5–10 年员工产出培养。</li>
             </ul>
           </div>
         </div>
 
-        <div class="sponsor-panel">
+        <div class="callout-quote-bar">
+          <strong>娄哥收尾三句话</strong>：「① AI 与跨境正在持续抹平信息差，但它们都只是拿结果的工具；② AI 给你的东西不是你的能力，转化为你自己的判断才是；③ 哪怕一件微小的事，深挖到一万米都是壁垒。」
+          <span class="callout-note">（现场前海港澳青年招聘负责人起立共鸣：将把「让 AI 当教练反问挖掘实习亮点」的方法直接带回去辅导港澳及应届求职学生。）</span>
+        </div>
+
+        <!-- Compact Sponsor Block -->
+        <div class="sponsor-box">
           <div class="sponsor-head">
             <div>
-              <span class="tag tag-gold">本场赞助方 · ADmall</span>
-              <h3>招聘需求 &amp; 业务合作模式（妮娜分享）</h3>
+              <span class="tag tag-gold">赞助方业务与招聘 · ADmall（妮娜分享）</span>
+              <h4>让 AI 触手可及：充值通道、静态住宅 IP、自研支付协议与 SEO 招募</h4>
             </div>
-            <div class="banner-links">
-              <a href="https://admallfb.com/?invite_code=F6934034" target="_blank" rel="noopener noreferrer" class="chip-link">ADmall 官网 (邀请码 F6934034) ↗</a>
+            <div class="chip-row">
+              <a href="https://admallfb.com/?invite_code=F6934034" target="_blank" rel="noopener noreferrer" class="chip-link">ADmall 官网 (推荐码 F6934034) ↗</a>
               <a href="https://partner.admallfb.xyz/" target="_blank" rel="noopener noreferrer" class="chip-link">代理合作站 ↗</a>
             </div>
           </div>
-          <div class="sponsor-grid">
-            <div>
-              <h4>1. 高薪招聘</h4>
-              <p>诚招资深 <strong>SEO 方向</strong> 伙伴（支持线下或远程办公），能力范围内薪资最高可达 <strong>5000 美金/月</strong>。</p>
-            </div>
-            <div>
-              <h4>2. 核心业务</h4>
-              <p>① ChatGPT、Claude、Gemini 等官方会员代充；② 邮箱与静态住宅 IP；③ 自研 Grok / Perplexity / GPT 正价全自动支付绑卡及取消续费协议；长期收 awsb Claude / Gemini 大额 Key。</p>
-            </div>
-            <div>
-              <h4>3. 三种代理 &amp; 11.28 福利</h4>
-              <p>无货源一件代发 / 独立站 API 接卡网 / 卡台系统服务。11.28 活动日免原价 <strong>$99 代理费</strong>，并赠送飞哥用 Vibe Coding 开发的 <strong>Claude 环境清理工具</strong>（检测流量绕行与防封环境）。</p>
-            </div>
+          <div class="sponsor-cols">
+            <div><strong>高薪招人</strong>：急招资深 <strong>SEO 方向</strong>（可远程/线下），最高 <strong>$5000/月</strong>。</div>
+            <div><strong>核心供给</strong>：ChatGPT / Claude / Gemini 官方充值通道、邮箱与静态住宅 IP（应对 Claude 严风控）、自研 Grok/Perplexity/GPT 全自动绑卡与取消续费正价支付协议。</div>
+            <div><strong>三种代理 &amp; 11.28 福利</strong>：无货源一件代发 / 独立站 API 接卡网 / 卡台系统；当天免原价 $99 代理费，并赠送飞哥用 Vibe Coding 制作的 <strong>Claude 环境清理工具</strong>（检测流量绕行防封）。</div>
           </div>
         </div>
       </section>
 
-      <!-- 04: Kim / Orbital -->
-      <section class="chapter" id="session-kim" data-tags="all product context">
+      <!-- 04: Kim / Orbital Deep Dive -->
+      <section class="chapter reveal" id="session-kim" data-tags="all product context" data-title="04 Kim（莫须意欲之）：Orbital 与上下文主权">
         <div class="chapter-head">
           <span class="chapter-num">04</span>
           <div>
-            <p class="chapter-kicker">KEYNOTE 03 · Kim（莫须意欲之 · 大厂 AI 产品经理）</p>
-            <h2 class="chapter-title">《Orbital 与上下文主权》：模型是电，Agent 是工人，上下文才是你的工厂</h2>
+            <p class="chapter-kicker">KEYNOTE 03 · Kim（莫须意欲之 · 深圳某大厂 AI 产品经理）</p>
+            <h2 class="chapter-title">《Orbital 与上下文主权》：模型是电力，Agent 是工人，上下文才是你的工厂</h2>
           </div>
         </div>
 
-        <div class="speaker-banner">
-          <div>
-            <strong>开源项目 Orbital</strong>：主打「上下文是你的，Agent 是可替换的」，让不同 Agent 在同一份工作空间与上下文里无缝接手协作。目前 GitHub 约 <strong>2.4k Stars</strong>（演讲中误播 Demo 后已在微信群补发正式演示视频）。
+        <div class="speaker-strip">
+          <div class="speaker-bio">
+            <strong>核心命题</strong>：开源项目 <strong>Orbital</strong>（GitHub 约 <strong>2.4k Stars</strong>）主打「上下文是你的，Agent 是可替换的」——让不同 Agent 在同一份 Workspace 工作空间里共享上下文、无损接手干活。Kim 从行业反常识现象、第一性原理到 1920 年工业革命史，给出了全场最具架构深度的推演。
           </div>
-          <div class="banner-links">
+          <div class="chip-row">
             <a href="https://github.com/zqiren/Orbital" target="_blank" rel="noopener noreferrer" class="chip-link">github.com/zqiren/Orbital ↗</a>
+            <span class="chip-static">正经 Demo 视频已发活动群</span>
           </div>
         </div>
 
-        <div class="paper-card">
-          <h3>为什么「三个月不学，有这么多东西就不用学了」？</h3>
-          <p>
-            去年花大精力学的 Coze/Dify 复杂工作流、繁琐 System Prompt、乃至大厂耗资 130 万 GPU 小时的后训练微调，随着基模进化正迅速失效——<strong>Cursor 砍掉 2/3 系统提示词，Vercel 把 Agent 从 17 个删到 2 个更快更好，Pi Agent 工具和提示词最少却最高效。</strong>因为这些都在「替模型思考」，模型越强，替它思考的价值越归零；唯一沉淀下来且稀缺的，是你独有的<strong>业务上下文资产</strong>（做公司财报时，智商普通的在岗 1 个月实习生远胜对公司零了解的爱因斯坦）。
-          </p>
+        <!-- 4-step logical arc -->
+        <div class="logic-chain">
+          <article class="logic-step">
+            <div class="logic-badge">推演 01 · 现象反推</div>
+            <h3>为什么「三个月不学，好多东西就不用学了」？</h3>
+            <p>去年 AI 产品经理拼命学 Coze/Dify 复杂工作流，如今 Coze 下架、Dify 式微；<strong>Cursor 砍掉 2/3 系统提示词</strong>成本下降且质量不变；某主流框架砍掉 <strong>80% 系统提示词与工具箱</strong>；<strong>Vercel 把 Agent 从 17 个删到 2 个</strong>效果更好耗时更短；极简代表 <strong>Pi Agent</strong> 工具和提示词最少却最高效；甚至大厂砸 <strong>130 万 GPU 小时</strong>做的后训练微调，基模一迭代就归零。</p>
+            <p class="logic-takeaway"><strong>本质结论</strong>：所有被吃掉的东西都是在<strong>「替模型思考」</strong>。如今模型越来越会思考，「会想」不再稀缺，稀缺的是「模型有多懂你的业务场景」——做公司财报时，对公司零了解的爱因斯坦，干不过智商普通但入职一个月的实习生。</p>
+          </article>
+
+          <article class="logic-step">
+            <div class="logic-badge">推演 02 · 第一性原理</div>
+            <h3>《初恋 50 次》隐喻：Agent 每次醒来都是失忆的</h3>
+            <p>所谓 Agent Loop 本质是一连串彼此无记忆的模型调用——同一个会话的第一次和最后一次调用之间没有天然共享记忆，全靠系统把「日记（上下文）」注入进去。就像电影《初恋 50 次》里每天失忆的女主，靠男主早晨放的一盘录像带恢复记忆与角色。</p>
+            <div class="three-criteria">
+              <span><b>① 完整</b>：换任何 Agent 来读完一遍，都知道背景、进度与职责</span>
+              <span><b>② 够短</b>：不能光读日记就把窗口吃满，要留足上下文去干活</span>
+              <span><b>③ 谁都能看</b>：打破 Claude/Codex 各自孤岛记忆，拒绝人肉复制粘贴</span>
+            </div>
+          </article>
+
+          <article class="logic-step">
+            <div class="logic-badge">推演 03 · 记忆边界治理</div>
+            <h3>为什么必须按「项目」而不是「Personal Agent」管记忆？</h3>
+            <p>Kim 直言不相信无边界的 Personal Agent：如果一个全局助手既帮你做增长投放又陪你闲聊，你随口说「下午想吃湘菜」「我爱吃葡萄」，下次做产品海报它可能莫名塞进湖南元素——<strong>没有边界，噪音与经验根本分不开</strong>。</p>
+            <p class="logic-takeaway"><strong>Orbital 解法（三大职责）</strong>：以<strong>「项目目标」作过滤边界</strong>（与项目无关的闲聊直接不记），拉高上下文有用信息密度；Orbital 不抢执行活，专职做三件事——① 维护跨 Agent 上下文；② 沉淀项目经验教训与当前状态；③ 通过「工作台」把新任务按状态派发给合适的 Agent。</p>
+          </article>
+
+          <article class="logic-step logic-step-highlight">
+            <div class="logic-badge">推演 04 · 工业史拐点 × 工程实现</div>
+            <h3>1920 泰勒流水线启示 + 跨模型 87%→13% 无损交接</h3>
+            <p>1899–1919 年电力普及率从 3% 飙到 53%，工人产出仅涨 27%（对应今日 Google 统计：<strong>90% 开发者用上 AI，但公司整体产出仅涨 10%</strong>）；直到 <strong>1920 年泰勒发明流水线</strong>把发动机拆成 <strong>84 道工序</strong>，哪怕岗位月替换率 30%（一月换 4 次），生产力仍迎来拐点暴增——因为工艺和经验沉淀在工厂工序里，而不是工人个人身上。</p>
+
+            <div class="analogy-trio">
+              <div class="an-box">
+                <small>生产动力</small>
+                <strong>电力 ＝ 大模型</strong>
+                <span>越来越强、越来越便宜，不是你的资产</span>
+              </div>
+              <div class="an-box">
+                <small>可替换执行者</small>
+                <strong>工人 ＝ Agent</strong>
+                <span>随时可换，防单家额度耗尽或封号卡死</span>
+              </div>
+              <div class="an-box an-box-core">
+                <small>真正的核心资产</small>
+                <strong>流水线 ＝ 上下文环境</strong>
+                <span>所有经验教训留在自己手里，Agent 来了又走</span>
+              </div>
+            </div>
+
+            <div class="handoff-box">
+              <div class="handoff-head">
+                <strong>底层硬核细节：KV Cache 不可共享，跨模型怎么无损交接？</strong>
+                <span>交接体积严格控在 &lt; 60KB</span>
+              </div>
+              <p>不同厂商（甚至同厂不同代）模型的 Tokenizer 和维度不同，且 KV Cache 在服务商机器上无法共享。解剖完整 Session Log 后发现：<code>tool call / tool result</code> 占了约 <strong>87%</strong> 的上下文体积，真正展示给人的文本决策仅占约 <strong>13%</strong>。交接时直接剥离 87% 的冗余工具结果（保留按需回查入口），只把 13%（<strong>&lt;60KB</strong>）的精炼文本递给下一个 Agent，实现低成本跨会话/跨模型无缝接力。</p>
+              <div class="ratio-bar" aria-label="Session Log 上下文占比可视化">
+                <div class="ratio-noise" style="width: 87%">tool call / tool result ≈ 87%（交接时剥离，按需回查）</div>
+                <div class="ratio-signal" style="width: 13%">13%</div>
+              </div>
+            </div>
+          </article>
         </div>
 
-        <!-- Analogy Table -->
-        <div class="analogy-card">
-          <h3>1920 泰勒流水线 × 电力革命：AI 时代的三层生产关系</h3>
-          <p class="analogy-sub">
-            1899–1919 年电力普及率从 3% 飙升至 53%，工人产出却仅提升 27%（正如今天 Google 统计 <strong>90% 开发者用上 AI，产出只涨 10%</strong>）；直到 1920 年泰勒发明流水线把发动机拆成 <strong>84 道标准工序</strong>，即便月换人率 30%（一月换 4 次）效率依然暴增——因为经验沉淀在工厂里，而不是工人身上。
-          </p>
-          <div class="analogy-grid">
-            <div class="analogy-col">
-              <span class="analogy-tag">动力层</span>
-              <h4>电力 ＝ 大模型</h4>
-              <p>会越来越强、越来越便宜。它只是外购的动力，<strong>不是你的核心资产</strong>。</p>
-            </div>
-            <div class="analogy-col">
-              <span class="analogy-tag">执行层</span>
-              <h4>工人 ＝ 各类 Agent</h4>
-              <p>Claude、Codex 等<strong>必须随时可替换</strong>，绝不能因单家封号或停用额度而让全盘工作瘫痪。</p>
-            </div>
-            <div class="analogy-col analogy-col-accent">
-              <span class="analogy-tag">核心资产层</span>
-              <h4>流水线 ＝ 上下文环境</h4>
-              <p>所有工艺改进、项目经验与教训全部沉淀在这里，<strong>上下文主权必须留在自己手里</strong>。</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="two-col-cards">
-          <div class="paper-card">
-            <h3>第一性原理：《初恋 50 次》与项目边界</h3>
-            <ul class="clean-list">
-              <li><strong>Agent 每次醒来都是失忆的</strong>：靠注入「录像带（日记）」恢复角色与进度。好日记必须满足 3 个条件：<strong>完整、够短（留足窗口干活）、谁都能看（跨 Agent 共享）</strong>。</li>
-              <li><strong>为什么用「项目」而不是「Personal Agent」做边界</strong>：Personal 没有边界，你随口提一句「喜欢吃葡萄 / 想吃湘菜」，Agent 做增长海报时可能塞进无关生活噪音；以「项目目标」作边界，才能最大化有用信息密度。</li>
-            </ul>
-          </div>
-          <div class="paper-card">
-            <h3>跨模型无损交接的技术拆解</h3>
-            <p class="small-note">不同模型（甚至同厂商不同代模型）的 KV Cache 因 Tokenizer 和维度不同无法共享，Kim 团队解析 Session Log 发现：</p>
-            <div class="ratio-bar" aria-label="上下文体积占比">
-              <div class="ratio-noise" style="width: 87%">tool call / result 约占 87%（按需回查）</div>
-              <div class="ratio-signal" style="width: 13%">13%</div>
-            </div>
-            <p class="small-note">交接时直接剔除占 87% 的冗余工具输出，只提取约 <strong>13%（严格限制在 60KB 以内）</strong> 的可读对话与决策文本交给下一个 Agent，实现低损耗无缝接力。</p>
-          </div>
-        </div>
-
-        <div class="qa-section">
-          <h3 class="qa-heading">Kim 现场硬核 Q&amp;A 精华</h3>
-          <details class="qa-item">
-            <summary>Q1：ChatGPT / 本地项目对话框太多太乱怎么管理？</summary>
+        <div class="qa-wrap">
+          <h3 class="qa-title">Kim 现场 5 组硬核 Q&amp;A 深度还原</h3>
+          <details class="qa-item" open>
+            <summary>Q1：ChatGPT / 本地对话框太多、手机闲聊和电脑工作混在一起怎么管？</summary>
             <div class="qa-body">
-              ① <strong>主会话 + 子会话分层</strong>：主会话只聊架构与宏观设计，把写代码等杂乱执行上下文丢给子会话；② 如果有 Orbital 这类工具在汇报后自动沉淀经验教训进项目记忆，<strong>直接开新 Session 即可，根本无需维护旧对话框</strong>。
+              ① <strong>主会话 + 子会话分层</strong>：主会话只和 AI 讨论宏观架构与设计，把写代码、跑命令等看完就扔的杂乱执行丢给子会话，大幅压缩主会话噪音；② <strong>按项目隔离 + 不管历史会话</strong>：如果工具每次汇报完都自动把该记的沉淀进项目记忆里，根本不需要翻旧对话框，每次直接开新 Session 就行。
             </div>
           </details>
           <details class="qa-item">
-            <summary>Q2：大厂真实的 AI 阵痛期是什么样？会更轻松还是更累？</summary>
+            <summary>Q2：Orbital 这么核心的能力为什么坚持开源，不封闭做商业化？</summary>
             <div class="qa-body">
-              正处于剧烈阵痛期。传统「产品写 PRD → 交互出稿 → 对齐 → 开发实现」人类沟通带宽太低，正在失效；现在产品直接用现有生产组件出前端原型甚至打通后端，<strong>「超级个体」一个人闭环流程</strong>，流程外不愿拥抱变化的「老人」变空，这也是近期不少团队裁员的底层原因。
+              因为 Orbital 的核心承诺是「上下文是你的」——必须给用户 100% 的控制权与透明性，所有数据留在本地。不能像某些网盘那样「上传很快，传上去就不是你的了、下载限速」，开源是在兑现主权承诺。
             </div>
           </details>
           <details class="qa-item">
-            <summary>Q3：大厂面试还在考算法八股，但学生精力花在 AI 做项目上怎么办？</summary>
+            <summary>Q3：大厂真实的 AI 转型现状是什么？员工更轻松了还是更累了？</summary>
             <div class="qa-body">
-              现在真正做 AI 的团队极度渴望能「一人闭环做出真实项目、讲清技术栈与 Agent 管理经验」的新鲜血液。<strong>求职是双向选择</strong>：如果面试官还在死考八股文或问怎么搭传统队列，说明该部门拥抱变化慢、可能走不长，不必为大厂名头硬挤。
+              正处于剧烈阵痛期。过去「产品写 PRD → 交互出设计稿 → 双方对齐 → 开发实现」的传统协作链条正在瓦解——<strong>人类的沟通带宽太低了</strong>。现在有能力的 PM 直接用生产组件出前端原型甚至打通后端，<strong>「超级个体」一人闭环全流程</strong>；流程外不愿拥抱变化的「老人」迅速变空，这也是近期很多裁员的底层真相。
             </div>
           </details>
           <details class="qa-item">
-            <summary>Q4：什么才是真正的 AI Native 人才？</summary>
+            <summary>Q4：学生精力全花在用 AI 做项目，可大厂面试还在考算法题和八股文怎么办？</summary>
             <div class="qa-body">
-              不是把 Agent 当成上代 Chatbot（事无巨细喂输入、逐行核验），而是真正理解 Agent 的短板（无全局架构观、context lossy），把<strong>全局架构思维、宏观判断与人脑持续学习能力</strong>握在自己手里，把细节大胆放手给 Agent。
+              ① 真正拥抱 AI 的团队对能「一人闭环做出好项目、讲清技术栈与 Agent 管理经验」的新鲜血液求贤若渴，<strong>作品集极其重要</strong>；② <strong>求职是双向挑选</strong>：Kim 自己社招面试时遇到还在考怎么搭传统队列的面试官，心里直接判断「这部门可能干不久」——没必要为了大厂名头硬挤还没拥抱时代的部门。
+            </div>
+          </details>
+          <details class="qa-item">
+            <summary>Q5：到底什么才算真正的「AI Native 人才」？</summary>
+            <div class="qa-body">
+              它是一种思维模式：不要再把 Agent 当上代 Chatbot（事无巨细喂超长输入、逐字盯着核验），而要清楚 Agent 的长处与短板（无全局架构观、context 有损、窗口受限），<strong>把宏观架构思维与人脑持续学习能力掌握在自己手里，把执行细节放心交给 Agent。</strong>
             </div>
           </details>
         </div>
       </section>
 
       <!-- 05: Roundtable -->
-      <section class="chapter" id="roundtable" data-tags="all product career money">
+      <section class="chapter reveal" id="roundtable" data-tags="all product career money" data-title="05 圆桌论坛：五大议题碰撞与四位嘉宾深度复盘">
         <div class="chapter-head">
           <span class="chapter-num">05</span>
           <div>
-            <p class="chapter-kicker">PANEL DISCUSSION · 主持：Vegas（刘哥，现场被临时拉上台即兴主持）</p>
+            <p class="chapter-kicker">ROUNDTABLE · 主持：Vegas（刘哥，现场被临时 Cue 上台即兴主持）</p>
             <h2 class="chapter-title">圆桌论坛：《真枪实弹：从使用到变现走通的路》</h2>
           </div>
         </div>
 
-        <!-- Interactive Guest Tabs -->
-        <div class="panel-controls" role="tablist" aria-label="选择圆桌嘉宾查看详细复盘">
-          <button class="panel-tab is-active" data-guest="all" role="tab" aria-selected="true">四人对比总览</button>
-          <button class="panel-tab" data-guest="jiawei" role="tab" aria-selected="false">黄佳伟 (siuser小伟)</button>
-          <button class="panel-tab" data-guest="erwin" role="tab" aria-selected="false">一博 (ErwinWu)</button>
-          <button class="panel-tab" data-guest="zach" role="tab" aria-selected="false">扎克 (Zach)</button>
-          <button class="panel-tab" data-guest="fries" role="tab" aria-selected="false">薯条哥 (邪恶大手王)</button>
+        <p class="chapter-lead">
+          圆桌集结了四位站位完全不同的实践者：<strong>黄佳伟（siuser小伟）</strong>、<strong>一博（ErwinWu，港理工在读博士）</strong>、<strong>扎克（Zach，原亿级亚马逊运营负责人）</strong>、<strong>薯条哥（邪恶大手王，四线城市设计公司老板）</strong>。下面先按 Vegas 现场抛出的 <strong>5 个尖锐议题</strong> 还原多方观点碰撞，再呈现四位嘉宾的独立完整画像。
+        </p>
+
+        <!-- Part A: 5 Topic Clashes (Interactive Tabs) -->
+        <div class="clash-module">
+          <div class="clash-header">
+            <span class="card-kicker">VIEWPOINT CLASH · 五大尖锐议题交锋</span>
+            <div class="clash-tabs" role="tablist" aria-label="选择圆桌议题">
+              <button class="clash-tab is-active" data-clash="quit" role="tab" aria-selected="true">① 何时辞职创业？</button>
+              <button class="clash-tab" data-clash="track" role="tab" aria-selected="false">② 快钱 vs 长期主义</button>
+              <button class="clash-tab" data-clash="fomo" role="tab" aria-selected="false">③ AI 时代焦虑吗？</button>
+              <button class="clash-tab" data-clash="fail" role="tab" aria-selected="false">④ 最惨痛的失败坑</button>
+              <button class="clash-tab" data-clash="student" role="tab" aria-selected="false">⑤ 学生/新人破局路</button>
+            </div>
+          </div>
+
+          <div class="clash-stage">
+            <div class="clash-pane is-active" data-clash-pane="quit">
+              <h4>议题 1：上着班总想辞职做 AI 创业，到底什么时候才该走？</h4>
+              <div class="clash-grid">
+                <div class="clash-item">
+                  <strong>扎克 · 稳健底线测算法</strong>
+                  <p>不劝任何人盲目裸辞。他在公司做到亿级 GMV 但薪资有上限、股权没谈拢后，并没有立刻离职，而是先在职写公众号开源 Skill 攒下 <strong>1500 人免费群 + 100+ 付费星球 + 官方讲师抬头 + B2B 咨询意向</strong>，算清「哪怕最差只靠卖课也能覆盖上班的沉没成本」，7 月才提辞职。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>黄佳伟 · 职场「三要素」法则</strong>
+                  <p>判断一份工作值不值得继续待着，看它是否至少占了以下三点之一：<strong>① 有足够空闲时间让你探索自己；② 有足够高的收入；③ 有足够清晰的前途</strong>。占一条就先稳住，直到业余跑出明确正反馈和更高上限再切换。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>一博 · 多退路安全网策略</strong>
+                  <p>千万不要一条路走到黑，且项目经验在多条路径间完全可复用：在校做项目找 VC 创业 → 退一步凭项目经验进公司当小部门 Leader → 再退一步发论文留高校当讲师 → 最后兜底公务员。退路越足，做产品心态越从容。</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="clash-pane" data-clash-pane="track">
+              <h4>议题 2：AI 创业怎么选赛道？该赚快钱还是做长期主义？</h4>
+              <div class="clash-grid">
+                <div class="clash-item">
+                  <strong>薯条哥 · 屁股决定脑袋 + 共性需求</strong>
+                  <p>生意本质就两件事：<strong>产品（找走出门随便拉一个路人也有的共性需求）+ 销售</strong>。当生存线都紧绷时，90% 的人都会先抓快钱；但度过生存期后必须转向<strong>能沉淀资产的长期主义</strong>，否则风口一过「赚的钱又会还给大自然」。现在 AI 试错成本极低（一两百订阅费即可 1 天上线验证），上午有想法晚上就能上线测真伪。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>黄佳伟 · 流量先行 + 对标头部算天花板</strong>
+                  <p>冷启动阶段<strong>流量最重要</strong>，没有 IP 卖什么都难，必须先借公域热点与内容跑出第一波流量。中长期选赛道要拿行业头部对标算清上限：个人自媒体/知识付费适合普通人跑通百万级但有上限，而把能力封装成<strong>高复购订阅制或服务 B 端刚需</strong>（服务好一家转介绍极高），天花板和抗风险能力高得多。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>扎克 · 「三圈交集」职业/创业定位</strong>
+                  <p>把<strong>「你想做的 × 你能做的 × 能赚钱的」</strong>全部列出来找中间交集（比如他很喜欢咖啡，但算下来不赚钱就果断放弃；而自己有计算机底子对数据敏感 + 电商上限高，就能乐在其中地复盘每一天涨跌）。</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="clash-pane" data-clash-pane="fomo">
+              <h4>议题 3：模型每周都在狂飙，你们会有 FOMO 或被淘汰的焦虑吗？</h4>
+              <div class="clash-grid">
+                <div class="clash-item">
+                  <strong>一博 · 自我效能感（前沿 5%）</strong>
+                  <p>唯一的小焦虑是「看大家都在涨粉，自己只有 1000 多粉」。心态上要建立心理学里的 <code>Self-efficacy</code>（自我效能感）：别只盯着前面 5% 焦虑，回头看看<strong>你身后站着 95% 还不会用 AI 的人</strong>，你已经在时代前沿。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>薯条哥 · 四线城市视角彻底不焦虑</strong>
+                  <p>生活在四线城市，<strong>身边 80% 的人连 ChatGPT 是什么都不知道</strong>，更别说 Claude。坐在这里的人按全国 14 亿人看已经领先一两年了——完全没必要钻金字塔尖，<strong>等一线北上广深跑通商业模式，拿到省会和三四线城市降维复用</strong>，大把机会。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>扎克 · 商业模式与「老运营+AI」的深层焦虑</strong>
+                  <p>不担心被时代抛下，焦虑点有二：① 会用 AI 后什么都能做，反而难选出<strong>最稳健长期的商业模式</strong>；② 行业越来越倾向「老运营 + AI」直接操盘大预算，留给新人拿真金白银练手的机会变少，新人更需啃透官方课程把基本功打死。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>黄佳伟 · 接受不确定性，用现金流托底</strong>
+                  <p>会有怕错过红利窗口的紧迫感，但创业本身就是与不确定性共舞——没有任何一个风口能保证吃一辈子，解法是<strong>先靠稳健现金流稳住心态，再逐步做业务多元化</strong>，干就完了。</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="clash-pane" data-clash-pane="fail">
+              <h4>议题 4：真枪实弹踩坑账本——你做过最失败的一步是什么？</h4>
+              <div class="clash-grid">
+                <div class="clash-item">
+                  <strong>黄佳伟 · 合同防跳单漏洞 &amp; 远程管跨界协作</strong>
+                  <p>① 从 0 到 1 交付转量产/分成时，<strong>合同边界与防跳单条款没写死</strong>导致被绕过，现在每份合同必先丢给多个 AI 交叉审完自己再审；② 做多环节强耦合的跨专业项目时，套用纯线上外包思维远程放养，导致协同与联调全面失控。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>一博 · 选错需求强度 + 硬刚 SEO 红海</strong>
+                  <p>脑袋一热做了音视频转录站，上线后发现两大硬伤：① <strong>竞品已有三四年 SEO 积累根本打不过</strong>，只能靠个人推特导流；② <strong>需求不够硬</strong>，只是「偶尔想要」而非工作流刚需，现正转型服务自媒体工作室和财经分析员的刚需工作台。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>扎克 · 盲抄众筹爆款 + 降价假象二次补货</strong>
+                  <p>看众筹数据好就照搬打样洗漱包上亚马逊，没理解亚马逊消费者的真实需求，首波投流直接亏；停广告降价到 $29.99 后看着「好像跑平了」产生错觉，立刻补第二批货，货到重开广告涨回原价又卖不动，连亏两波。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>薯条哥 · 严禁战略级重资产 All in</strong>
+                  <p>一句话血泪警告：<strong>「战术上可以喊 All in AI，但战略上千万不要卖车卖房、重资产押注某一个行业或项目。」</strong></p>
+                </div>
+              </div>
+            </div>
+
+            <div class="clash-pane" data-clash-pane="student">
+              <h4>议题 5：给在场大学生与职场新人的可执行破局建议</h4>
+              <div class="clash-grid">
+                <div class="clash-item">
+                  <strong>黄佳伟 · 黑客松 + 公域输出做「活简历」</strong>
+                  <p>用 Agent 每天监控黑客松赛事和 GitHub 爆款趋势仓库，带着项目去打比赛拿奖，同时把解决每个真实问题的过程拍成视频/写复盘发公域，<strong>「一鱼多吃」——公开作品与持续更新的 GitHub 就是最好的简历</strong>，甚至不需要海投，机会会主动找上门。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>一博 · 「课可以不上，事一定要做」</strong>
+                  <p>本科绩点并不高（70 多分），但正是靠大三做项目和社交，让本科项目导师看到「这个人能做事」，后来顺理成章去港理工读博。多去高质量社群社交、多做真实项目，意外惊喜往往来自实干。</p>
+                </div>
+                <div class="clash-item">
+                  <strong>扎克 · 啃透官方课程打牢基本功</strong>
+                  <p>在职先用 AI 放大主业效率、开源工作流攒信任筹码；操盘机会变少时，学习大门永远敞开——当年靠下班花两三个月啃完亚马逊广告全部官方课程打牢底子，如今加上 AI 辅助学习，基本功练得越扎实，真给机会时出错率越低。</p>
+                </div>
+              </div>
+            </div>
+          </div>
         </div>
 
-        <!-- Comparative Matrix (Default / All) -->
-        <div class="matrix-wrap" id="panelMatrix">
-          <table class="comparison-table">
-            <thead>
-              <tr>
-                <th>嘉宾</th>
-                <th>起点背景</th>
-                <th>变现与转型路径</th>
-                <th>最惨痛踩坑 / 亏损</th>
-                <th>给参会者的核心忠告</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td><strong>黄佳伟</strong><br><span class="mono-sub">siuser小伟</span></td>
-                <td>21–24 年考研；非科班；24.4 月薪 800 小红书助理起步</td>
-                <td>游戏 AIGC 绘画 (12K) → AI 代写/提示词 (10w+) → 闲鱼 ESP32 硬件外包 (首大单 40w+，年流水百万+) → <strong>B 端算力盒子「交话费」月订阅</strong></td>
-                <td>去年膨胀后<strong>合同没写好</strong>（被资方/客户跳过直接找工厂量产，痛失含 97 万订单在内的项目）+ 远程管理硬件联调失误，<strong>今年亏几十万并解散团队</strong></td>
-                <td>自媒体/知识付费天花板在千万级，算力基础设施是百亿级；找有拼劲的实习生+给足算力，用 AI 日报把经验沉淀到公司 SOP</td>
-              </tr>
-              <tr>
-                <td><strong>一博</strong><br><span class="mono-sub">ErwinWu</span></td>
-                <td>哈工大深圳机械本科（寒假自学编程进华为/字节/Shopee offer），现<strong>港理工读博</strong></td>
-                <td>响应群需求做<strong>视频转录网站</strong>（100+ 用户、200+ 小时，Jasper 付费 100 元为最大客户，正接触 VC）</td>
-                <td><strong>伪刚需 + SEO 红海</strong>：普通转录只是「偶尔想要」而非工作流刚需，且 SEO 打不过三四年老站；正转型媒体/财经刚需工作台</td>
-                <td><strong>多条退路策略</strong>（创业→部门 Leader→论文留校讲师→公务员）；「课可以不上，事一定要做」；站在领先 95% 人的前沿 5%</td>
-              </tr>
-              <tr>
-                <td><strong>扎克</strong><br><span class="mono-sub">Zach</span></td>
-                <td>计算机本科，原亚马逊跨境电商运营负责人（亿级 GMV）</td>
-                <td>在职写公众号+<strong>开源选品 Skill</strong>（2 天拉满 500 群→1500+）→ 知识星球 (100+ 付费) → 7 月辞职做<strong>工贸一体工厂联合经营</strong></td>
-                <td>盲目抄众筹爆款（洗漱包）在亚马逊开售，未理解真实消费需求；降价停广告产生假性好转后<strong>二次补货，再亏第二波</strong></td>
-                <td><strong>算清底线与沉没成本再辞职</strong>（在职先攒社群/B2B 咨询筹码）；找「想做×能做×能赚钱」三圈交集；老运营+AI 下新人更要打牢基本功</td>
-              </tr>
-              <tr>
-                <td><strong>薯条哥</strong><br><span class="mono-sub">邪恶大手王</span></td>
-                <td>四线城市设计公司老板，今年 6 月才接触 AI 与 X</td>
-                <td>9 月写《AI 代充拆解》爆火后 <strong>1 天搭出 AI 订阅比价撮合网站</strong>，日均 1 万真实访问（含爬虫 4 万+），拿下 ADmall 首个赞助</td>
-                <td>血泪教训：<strong>战术上可喊 All in AI，战略上绝对不能重资产 / 卖房卖车 All in</strong></td>
-                <td>找大街上普通人也有的共性需求，用极低成本（100–200 元订阅）1 天试错；四线城市 80% 不知 GPT，<strong>北上广深跑通后向下沉市场复用</strong></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-
-        <!-- Detailed Guest Cards -->
-        <div class="guest-cards" id="guestCards">
-          <article class="guest-card" data-guest-id="jiawei">
-            <div class="guest-head">
-              <h3>黄佳伟（siuser小伟）</h3>
-              <span class="tag tag-accent">草根逆袭 × 硬件踩坑 × B端算力</span>
+        <!-- Part B: 4 Individual Guest Profiles -->
+        <h3 class="sub-heading">四位圆桌嘉宾独立复盘档案</h3>
+        <div class="guest-grid">
+          <article class="guest-card">
+            <div class="guest-top">
+              <div>
+                <h4>黄佳伟（siuser小伟）</h4>
+                <span class="mono-sub">实战派连续折腾者 · 经验提炼版</span>
+              </div>
+              <span class="tag tag-accent">实战经验 &amp; 避坑</span>
             </div>
-            <div class="guest-body">
-              <p><strong>从 800 元助理到百万硬件流水</strong>：24 年 4 月找 800 元小红书助理，5 月学 AIGC 绘画进游戏公司（月薪 12K，公司 90 多人唯一会 AI，抽空搭智能体写提示词，5 条收 1500 元）；借嵌入式学员切入闲鱼/小红书接 ESP32 毕设与企业定制，聚拢 900+ 写手（客户端卖 1.4–1.5 万、压给写手 4–5 千），第一笔大单 40 多万，25 年硬件创业流水做到 100 多万。</p>
-              <p><strong>亏几十万的两大教训</strong>：① <em>合同漏洞</em>：把一款 0 到 1 车载机器人做到可量产后想每台收 20%（约 50 元）监工费，客户直接跳过找工厂生产，另一笔与极豆车企谈的 97 万订单也同样流失——现在所有合同都让多个 AI 审完自己再审；② <em>管理失误</em>：自身不懂硬件却让月薪五六万的老工程师居家办公，3D 结构与软硬件联调全卡住。</p>
-              <p><strong>现在怎么干与用人认知</strong>：今年 5 月解散团队后转型稳健 B 端算力服务（与中通服合作，把算力中转打包成硬件盒子卖给企业，多家稳定月收 1 万+/家「像交话费一样」）；并从大厂/大佬处学到新思路——<strong>从 1 月起招日薪 200 元左右的大学生实习生，给足无限算力</strong>，让他们用 AI 写日报沉淀进公司 SOP，「人走 SOP 留下」。</p>
-            </div>
+            <ul class="detail-list">
+              <li><strong>起盘心态</strong>：不给自己设限，早期优先拿真实反馈与现金流建立正循环，再逐步向高复购、重服务的 B 端与订阅制模式升级。</li>
+              <li><strong>赛道与天花板</strong>：冷启动靠流量与公域内容破冰；长期必须对标头部算清赛道上限，把能力封装成可持续复购的产品而非一次性买卖。</li>
+              <li><strong>两条核心避坑铁律</strong>：① 涉及 0→1 交付转量产/分成，<strong>合同条款与防跳单边界必须写死</strong>（多 AI 交叉审合同 + 人工把关）；② 跨领域强耦合项目不能套用纯线上外包思维远程放养。</li>
+              <li><strong>冷启动「一鱼多吃」</strong>：监控黑客松与 GitHub 新趋势仓库找切入点，把踩坑与解决过程同步做成自媒体内容，让公开作品成为最强个人名片。</li>
+            </ul>
           </article>
 
-          <article class="guest-card" data-guest-id="erwin">
-            <div class="guest-head">
-              <h3>一博（ErwinWu）</h3>
-              <span class="tag">港理工在读博士 × 生产级交付 × 多退路路线图</span>
+          <article class="guest-card">
+            <div class="guest-top">
+              <div>
+                <h4>一博（ErwinWu）</h4>
+                <span class="mono-sub">哈工大深圳本科 · 港理工在读博士</span>
+              </div>
+              <span class="tag">生产级交付 &amp; 多退路</span>
             </div>
-            <div class="guest-body">
-              <p><strong>背景与产品实验</strong>：哈工大深圳机械本科，大三寒假自学编程进华为、拿字节与 Shopee Offer，后随本科项目导师赴港理工读博（「让导师和学校养着做想做的事」）。看到刘哥在群里说想把视频转稿进知识库，快速上线视频转录网站，累计 100+ 用户、200+ 小时转录（Jasper 付费 100 元成最大客户，已有 VC 联系）。</p>
-              <p><strong>坦诚复盘失败点</strong>：当时脑袋一热直接做，上线后发现两大致命伤——① <em>竞品做了三四年 SEO 根本打不过</em>，只能靠个人推特导流；② <em>需求不够硬</em>，只是大家「偶尔想要」而不是工作流刚需。接下来准备升级为面向自媒体工作室和财经分析员的刚需工作台。</p>
-              <p><strong>给在场学生的四重退路建议</strong>：千万不要一条路走到黑，且经验跨路径完全可复用——① 做项目找 VC 创业；② 带项目经验进公司当小部门 Leader；③ 论文照发留校/去香港高校当讲师；④ 最终兜底公务员。同时鼓励本科生/研究生「课可以不上，事一定要多做，多去社交」，用 AI 建立自我效能感。</p>
-            </div>
+            <ul class="detail-list">
+              <li><strong>真实路径</strong>：机械跨考自学编程进华为、拿字节/Shopee Offer，随本科项目导师赴港理工读博，保持「学校托底 + 自由做项目」的高容错空间。</li>
+              <li><strong>产品实战</strong>：响应群聊需求做出视频转录网站，已跑通生产级测试（100+ 用户、200+ 小时转录，Jasper 付费 100 元为最大客户，正接触 VC）。</li>
+              <li><strong>复盘升级</strong>：坦承普通转录「需求不够硬 + 打不过三四年老站 SEO」，正转向服务自媒体工作室和财经分析员的刚需工作台。</li>
+              <li><strong>四重退路思维</strong>：创业 → 部门 Leader → 学术留校讲师 → 公务员，经验跨路复用。</li>
+            </ul>
           </article>
 
-          <article class="guest-card" data-guest-id="zach">
-            <div class="guest-head">
-              <h3>扎克（Zach）</h3>
-              <span class="tag">原大卖运营负责人 × 开源引流 × 工厂联合经营</span>
+          <article class="guest-card">
+            <div class="guest-top">
+              <div>
+                <h4>扎克（Zach）</h4>
+                <span class="mono-sub">计算机本科 · 原亚马逊大卖运营负责人</span>
+              </div>
+              <span class="tag">开源引流 &amp; 工厂联合经营</span>
             </div>
-            <div class="guest-body">
-              <p><strong>为什么敢辞职（稳健派账本）</strong>：在亚马逊公司从 1 亿做到 2 亿 GMV 薪资不翻倍、股权没谈拢后动了离开念头。但他没有裸辞——年初写公众号不求赚钱、直接开源选品与市场调研 Skill，两天建起 500 人群（后扩至 1500+），5 月开知识星球（100+ 付费），叠加亚马逊官方讲师头衔与 B2B 咨询意向，<strong>算清「哪怕最差出来卖课也能覆盖上班沉没成本」</strong>才在 7 月辞职，目前重心转向与传统工贸一体工厂做「联合经营」（工厂出货盘与资金大头，自己负责运营与 AI 赋能）。</p>
-              <p><strong>在职时亏掉两波货的复盘</strong>：曾看众筹数据好就直接打样压低成本上亚马逊卖洗漱包，忽略了亚马逊消费者并不想要那些微改动；首波投流亏钱后同事决定停广告降价到 29.99，看着「好像跑平了」立刻补第二批货，结果货到后一开广告涨价又卖不动，连亏两波。</p>
-              <p><strong>职场与行业焦虑</strong>：职业规划要找<strong>「想做 × 能做 × 能赚钱」</strong>三者交集（喜欢咖啡但不赚钱果断放弃）；未来公司越来越倾向「老运营 + AI」直接操盘大预算，新人拿真金白银练手的机会变少，更需要啃透官方课程打牢基本功。</p>
-            </div>
+            <ul class="detail-list">
+              <li><strong>从在职到创业的稳健闭环</strong>：年初写公众号开源选品/调研 Skill，两天拉满 500 人群（后扩至 1500+）→ 5 月开知识星球（100+ 付费）验证买单意愿 → 7 月辞职转向与传统工贸一体工厂做<strong>「联合经营」</strong>（工厂出货盘与资金大头，团队做运营+AI 赋能收服务费）。</li>
+              <li><strong>在职踩坑复盘</strong>：盲目抄众筹洗漱包、降价停广产生假性盈亏平衡后二次补货，连亏两波——深刻验证「必须懂平台真实消费者」。</li>
+              <li><strong>给职场人建议</strong>：找「想做×能做×能赚钱」交集，先在职攒够筹码算清沉没成本再跳。</li>
+            </ul>
           </article>
 
-          <article class="guest-card" data-guest-id="fries">
-            <div class="guest-head">
-              <h3>薯条哥（邪恶大手王）</h3>
-              <span class="tag">四线城市设计公司老板 × 1 天建站日活 1 万</span>
+          <article class="guest-card">
+            <div class="guest-top">
+              <div>
+                <h4>薯条哥（邪恶大手王）</h4>
+                <span class="mono-sub">四线城市设计公司老板 · 今年 6 月入局 AI</span>
+              </div>
+              <span class="tag">1天建站 &amp; 下沉市场</span>
             </div>
-            <div class="guest-body">
-              <p><strong>普通人 1 天跑出日活 1 万</strong>：主业在四线城市开设计公司，今年 6 月才开始接触 AI 和 X。9 月写了一篇拆解《AI 代充是怎么回事》的文章反响爆棚，发现大家都在找靠谱代充渠道，于是<strong>花 1 天时间做出「AI 订阅比价撮合网站」</strong>——不亲自下场做 C2C 卖货，而是做持续发展的平台。Cloudflare 总访问日均 4 万+（剔除爬虫约 <strong>1 万真实用户/天</strong>），第一个买单金主就是本场赞助商 ADmall 娄哥。</p>
-              <p><strong>对创业与 FOMO 的通透看法</strong>：① <em>试错成本极低</em>：过去做生意先租办公室招人花十来万，现在一两百块订阅费就能当天把想法上线验证，前提是找「出门随便拉一个路人也有」的共性需求；② <em>完全不需要焦虑</em>：四线城市身边 80% 的人连 ChatGPT 都不知道，坐在这里的人已领先全国绝大多数人，完全可以等一线跑通模式后拿到省会和下沉市场复用；③ <em>千万别卖房卖车重仓 All in</em>。</p>
-            </div>
+            <ul class="detail-list">
+              <li><strong>普通人低成本破局</strong>：主业与互联网完全无关，9 月写《AI 代充是怎么回事》爆火后捕捉到共性找渠道需求，<strong>花 1 天做出「AI 订阅比价撮合网站」</strong>，Cloudflare 日均访问 4 万+（剔除爬虫约 <strong>1 万真实用户/天</strong>），拿下本场赞助商 ADmall 首个赞助。</li>
+              <li><strong>商业思维</strong>：不做辛苦的 C2C 卖货，做可持续的撮合平台；试错成本极低，敢一天上线验证，但严防产出 AI 垃圾。</li>
+              <li><strong>反焦虑金句</strong>：四线城市 80% 人不知 GPT，等北上广深跑通再向下沉市场复用；战略上绝不重资产 All in。</li>
+            </ul>
           </article>
         </div>
       </section>
 
       <!-- 06: Open Mic -->
-      <section class="chapter" id="openmic" data-tags="all career money">
+      <section class="chapter reveal" id="openmic" data-tags="all career money" data-title="06 自由麦：逐风03 与王富贵的一线实况">
         <div class="chapter-head">
           <span class="chapter-num">06</span>
           <div>
-            <p class="chapter-kicker">OPEN MIC · 自由麦</p>
-            <h2 class="chapter-title">自由麦亮点：124:1 校招真相、代充利润账与大二学生破局</h2>
+            <p class="chapter-kicker">OPEN MIC · 自由麦实况</p>
+            <h2 class="chapter-title">自由麦亮点：124:1 校招真相、代充客服黑洞与大二学生破局</h2>
           </div>
         </div>
 
-        <div class="two-col-cards">
-          <div class="paper-card">
-            <span class="tag">逐风03 · @03AI12</span>
-            <h3>1. 求职投递、代充客服黑洞与防跳单铁律</h3>
-            <ul class="clean-list">
-              <li><strong>校招 124:1 的残酷比例</strong>：在 Boss 直聘投了 <strong>124 份简历只拿到 1 次面试</strong>（110–130 元/天的 AI 实习岗，且上周五面完尚未给答复），提醒同学们多投多练。</li>
-              <li><strong>AI 代充利润率 12%–15% 背后的隐藏成本</strong>：别只看单价，时间黑洞极大——① 售前答疑（网站写得再清楚客户还是逐条问）；② 售后客服（Claude 登录配置与风控极其耗时，现场致谢娄哥派客服分担）。</li>
-              <li><strong>中介业务血泪教训</strong>：早年代表高中跟复读机构谈合作时，让上下游直接碰面导致被「跳单」白丢大笔钱——<strong>务必隔离客户与上游</strong>。</li>
+        <div class="split-grid">
+          <article class="card">
+            <span class="tag">逐风03 · X: @03AI12</span>
+            <h3>1. 三个最接地气的一线数字与血泪教训</h3>
+            <ul class="detail-list">
+              <li><strong>校招真实体感（124 : 1）</strong>：在 Boss 直聘投出 <strong>124 份简历只换来 1 场面试</strong>，目标还是 110–130 元/天的 AI 实习岗且面完多日无回音——直言当前求职极卷，必须多投多练。</li>
+              <li><strong>AI 代充的真实账本（12%–15% 利润率）</strong>：利润看着稳，但<strong>隐形时间成本极高</strong>：① 售前获客（网页写清了价格和教程，客户仍会逐条再问一遍）；② 售后客服（Claude 登录配置与风控极其繁琐，现场致谢娄哥配客服大幅解放时间）。</li>
+              <li><strong>中介业务铁律——隔离上下游</strong>：早年代表高中跟高考复读机构谈合作时，让双方直接对接导致被「跳单」白白损失大笔佣金——<strong>做撮合中介，绝不能让客户和上游直接绕过你碰面</strong>。</li>
             </ul>
+          </article>
+
+          <article class="card">
+            <span class="tag">王富贵 · 北京高校大二在读 · 安卓开发者</span>
+            <h3>2. 暑期赴美拿 X Money 卡，与自研大学生应用「矿」</h3>
+            <ul class="detail-list">
+              <li><strong>冷门出海/体验通道</strong>：凭借大一暑假参加 <strong>Summer Work &amp; Travel（赴美带薪暑期项目）</strong>，拿到了马斯克的 <strong>X Money 卡</strong>（可能是全群唯一一张），为有出国或国际化意向的在校生打开了新视角。</li>
+              <li><strong>学生做真实产品的迭代路径</strong>：去年受「饿了么」启发对打卡软件「死」（不打卡就发提醒消息）产生兴趣，最近直接切入大学生自身痛点，开发了课程表录入 + 学期学习 KPI 离线数据分析工具 <strong>「矿」</strong>——用实际行动证明大二就能下场做产品。</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <!-- 07: Interactive Action Playbook -->
+      <section class="chapter reveal" id="playbook" data-tags="all product context career money" data-title="07 分角色可执行复盘行动清单">
+        <div class="chapter-head">
+          <span class="chapter-num">07</span>
+          <div>
+            <p class="chapter-kicker">ACTION PLAYBOOK · 可勾选保存进度</p>
+            <h2 class="chapter-title">听完怎么用？写给三类人的 15 项复盘行动清单</h2>
+          </div>
+        </div>
+
+        <div class="playbook-status">
+          <span>复盘执行进度（自动保存在本地浏览器）</span>
+          <div class="pb-right">
+            <strong id="pbProgressText">0 / 15</strong>
+            <button type="button" class="tool-btn" id="resetPlaybook">重置勾选</button>
+          </div>
+        </div>
+        <div class="pb-bar"><div class="pb-fill" id="pbFill"></div></div>
+
+        <div class="playbook-grid">
+          <div class="pb-col">
+            <h4>A. 想做独立产品（非技术 / 技术人）</h4>
+            <label class="pb-item"><input type="checkbox" data-pb="p1" /><span>找出最近 7 天让你最嫌麻烦的一件小事，套用得否「三句话模板」写出初版需求</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="p2" /><span>写代码前让大模型反问你至少 10 个边界、成本、赔付或异常问题</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="p3" /><span>盯紧 AI 第一轮输出，明确锁死轻量部署技术栈，不让 AI 随意套重模板</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="p4" /><span>用「手机实机 + 明天要交付的真实角色视角」完整走查一遍，大刀砍掉非核心按钮</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="p5" /><span>按「项目」而非全局闲聊管理上下文（参考 Orbital 思路），确保换 Agent 不丢项目资产</span></label>
           </div>
 
-          <div class="paper-card">
-            <span class="tag">王富贵 · 北京高校大二学生</span>
-            <h3>2. 赴美拿 X Money 卡，与自研大学生产品「矿」</h3>
-            <ul class="clean-list">
-              <li><strong>冷门海外路径</strong>：凭借大一暑假参加 <strong>Summer Work &amp; Travel（赴美带薪暑期项目）</strong>，拿到了马斯克的 <strong>X Money 卡</strong>（可能是全群唯一一张），为有出国/出海意向的同学提供了新思路。</li>
-              <li><strong>大学生做产品实践</strong>：受「饿了么」启发做出「死」打卡原型（不打卡就发消息提醒），近期进一步针对大学生痛点开发了课程表录入 + 学期学习 KPI 离线数据分析软件 <strong>「矿」</strong>，鼓励同龄人勇敢下场 Build。</li>
-            </ul>
+          <div class="pb-col">
+            <h4>B. 在校大学生 / 求职转型者</h4>
+            <label class="pb-item"><input type="checkbox" data-pb="c1" /><span>停掉纯「润色字句」式改简历，让 AI 当教练反问你项目阻力与商业闭环</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="c2" /><span>搭一个个人作品集网站，重点写透「具体怎么做的 + 对行业的理解」，不只是贴数据</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="c3" /><span>选一个想进的细分行业，亲手付费/深度体验 3–5 家同行产品并拆解其获客与转化漏斗</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="c4" /><span>参加一场黑客松或做一个真实小工具，把排坑全过程同步发成公域视频/复盘做「活简历」</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="c5" /><span>针对目标岗位用 Agent 定向精修简历，同时给自己规划至少 2 条可复用经验的退路</span></label>
+          </div>
+
+          <div class="pb-col">
+            <h4>C. 在职副业 / 准创业者</h4>
+            <label class="pb-item"><input type="checkbox" data-pb="m1" /><span>辞职前先算清「最差兜底能否覆盖上班沉没成本」，在职阶段先靠开源/内容攒信任筹码</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="m2" /><span>把「想做 × 能做 × 能赚钱」列成三栏找交集，并用头部体量测算赛道天花板</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="m3" /><span>用极低成本（1 天 + 百元订阅费）验证大街上普通人也有的共性需求，严禁重资产 All in</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="m4" /><span>涉及交付、分成、撮合或合作时，务必写死合同与上下游隔离条款，并用多 AI 交叉审合同</span></label>
+            <label class="pb-item"><input type="checkbox" data-pb="m5" /><span>别在红海卷 SEO 或伪刚需；关注一线已验证模式向二三四线市场/B 端刚需工作台的迁移机会</span></label>
           </div>
         </div>
       </section>
 
-      <!-- 07: Resources -->
-      <section class="chapter" id="resources" data-tags="all product context career money">
+      <!-- 08: Resources -->
+      <section class="chapter reveal" id="resources" data-tags="all product context career money" data-title="08 现场项目链接、课件与资源清单">
         <div class="chapter-head">
-          <span class="chapter-num">07</span>
+          <span class="chapter-num">08</span>
           <div>
-            <p class="chapter-kicker">LINKS, REPOS &amp; RECRUITMENT</p>
-            <h2 class="chapter-title">现场项目链接、课件与招募清单</h2>
+            <p class="chapter-kicker">VERIFIED LINKS &amp; ARTIFACTS</p>
+            <h2 class="chapter-title">现场项目链接、原始妙记与课件索引</h2>
           </div>
         </div>
 
         <div class="resource-grid">
-          <div class="resource-item">
-            <span class="res-type">飞书妙记原始记录</span>
-            <strong>上下半场现场录音逐字稿</strong>
+          <div class="res-card">
+            <span class="res-tag">飞书妙记原文</span>
+            <strong>上下半场完整现场录音</strong>
             <div class="res-links">
-              <a href="https://vi8r050ecuz.feishu.cn/minutes/obcnh18di9ubv1t6j3b5w3ft" target="_blank" rel="noopener noreferrer">上半场 (14:10–16:21) ↗</a>
-              <a href="https://vi8r050ecuz.feishu.cn/minutes/obcnh3oyn6q88oza1m76c34c" target="_blank" rel="noopener noreferrer">下半场 (16:28–18:02) ↗</a>
+              <a href="https://vi8r050ecuz.feishu.cn/minutes/obcnh18di9ubv1t6j3b5w3ft" target="_blank" rel="noopener noreferrer">上半场逐字稿 (2h10m) ↗</a>
+              <a href="https://vi8r050ecuz.feishu.cn/minutes/obcnh3oyn6q88oza1m76c34c" target="_blank" rel="noopener noreferrer">下半场逐字稿 (1h33m) ↗</a>
             </div>
           </div>
 
-          <div class="resource-item">
-            <span class="res-type">得否 · 案例与开源</span>
+          <div class="res-card">
+            <span class="res-tag">得否 · 实战案例与开源</span>
             <strong>太行深处苹果站 &amp; MarkX</strong>
             <div class="res-links">
               <a href="https://apple.defou.ai" target="_blank" rel="noopener noreferrer">apple.defou.ai ↗</a>
               <a href="https://markx.defou.ai" target="_blank" rel="noopener noreferrer">markx.defou.ai ↗</a>
-              <a href="https://github.com/wangdefou-dev/MarkX" target="_blank" rel="noopener noreferrer">GitHub · MarkX ↗</a>
+              <a href="https://github.com/wangdefou-dev/MarkX" target="_blank" rel="noopener noreferrer">github.com/wangdefou-dev/MarkX ↗</a>
             </div>
-            <p class="res-note">PPT 课件《先有麻烦，才有产品 - KOSX 分享.pdf》已上传活动群</p>
+            <p>PPT《先有麻烦，才有产品 - KOSX 分享.pdf》已发活动群</p>
           </div>
 
-          <div class="resource-item">
-            <span class="res-type">Kim · 开源项目</span>
-            <strong>Orbital（跨 Agent 上下文工作台）</strong>
+          <div class="res-card">
+            <span class="res-tag">Kim · 开源工作台</span>
+            <strong>Orbital（跨 Agent 上下文主权）</strong>
             <div class="res-links">
               <a href="https://github.com/zqiren/Orbital" target="_blank" rel="noopener noreferrer">github.com/zqiren/Orbital ↗</a>
             </div>
-            <p class="res-note">Demo 视频已在活动微信群补发</p>
+            <p>正式 Demo 演示视频已在活动微信群补发</p>
           </div>
 
-          <div class="resource-item">
-            <span class="res-type">ADmall · 赞助商与招聘</span>
-            <strong>AI 充值 / 静态 IP / 代理与 SEO 招聘</strong>
+          <div class="res-card">
+            <span class="res-tag">ADmall · 业务与招聘</span>
+            <strong>AI 充值 / 静态 IP / SEO 招聘</strong>
             <div class="res-links">
-              <a href="https://admallfb.com/?invite_code=F6934034" target="_blank" rel="noopener noreferrer">ADmall 官网 ↗</a>
+              <a href="https://admallfb.com/?invite_code=F6934034" target="_blank" rel="noopener noreferrer">ADmall 官网 (F6934034) ↗</a>
               <a href="https://partner.admallfb.xyz/" target="_blank" rel="noopener noreferrer">代理合作站 ↗</a>
             </div>
-            <p class="res-note">招资深 SEO（远程/线下，最高 $5000/月）</p>
+            <p>团队诚招资深 SEO（远程/线下，最高 $5000/月）</p>
           </div>
 
-          <div class="resource-item">
-            <span class="res-type">KOSX 现场互动</span>
-            <strong>X 官方推文与转发引用</strong>
+          <div class="res-card">
+            <span class="res-tag">KOSX 官方动态</span>
+            <strong>活动推文与转发引用</strong>
             <div class="res-links">
-              <a href="https://x.com/KOSX_ai/status/2125592248989749262" target="_blank" rel="noopener noreferrer">流程官宣推文 ↗</a>
+              <a href="https://x.com/KOSX_ai/status/2125592248989749262" target="_blank" rel="noopener noreferrer">活动正式流程官宣 ↗</a>
               <a href="https://x.com/kosx_ai/status/2126557866962358281" target="_blank" rel="noopener noreferrer">现场互动引用推文 ↗</a>
             </div>
           </div>
 
-          <div class="resource-item">
-            <span class="res-type">圆桌嘉宾现场招募</span>
-            <strong>实习生 &amp; 跨境电商 AI 培养</strong>
-            <p class="res-note">
-              <strong>黄佳伟</strong>：1 月起招实习生（约 200 元/天 + 充足算力沉淀 SOP）<br />
-              <strong>扎克</strong>：招对「跨境电商 + AI」感兴趣伙伴（提供无限算力亲自培养）
-            </p>
+          <div class="res-card">
+            <span class="res-tag">圆桌合作机会</span>
+            <strong>扎克 · 跨境电商 + AI 交流培养</strong>
+            <p>对「亚马逊跨境电商 + AI」方向有兴趣的伙伴，可在 KOSX 社群内联系扎克（Zach）深入交流合作机会。</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Author Brand Card -->
+      <section class="author-card reveal" id="authorCard" aria-labelledby="authorCardTitle">
+        <div class="author-intro">
+          <span class="author-kicker">KEEP IN TOUCH · 联系整理者</span>
+          <h2 id="authorCardTitle">siuser小伟</h2>
+          <p>
+            本场复盘手记由 <strong>siuser小伟</strong> 整理制作。想交流 AI 产品实践、内容增长、开源工具链，或对本场纪要补充细节与勘误，欢迎来找我聊聊：X 上看持续公开思考，微信适合具体交流与合作。
+          </p>
+        </div>
+        <div class="author-channels">
+          <a class="author-channel x-channel" href="https://x.com/_HIT_SZ_" target="_blank" rel="noopener noreferrer">
+            <span class="channel-icon" aria-hidden="true">𝕏</span>
+            <span class="channel-text">
+              <small>X / TWITTER</small>
+              <strong>@_HIT_SZ_</strong>
+              <em>公开思考 · AI 产品 · 增长实验</em>
+            </span>
+            <b class="channel-arrow" aria-hidden="true">↗</b>
+          </a>
+
+          <div class="author-channel wechat-channel">
+            <span class="channel-text">
+              <small>WECHAT / 微信</small>
+              <strong>siuserxiaowei</strong>
+              <button type="button" class="btn-copy-dark" data-copy-text="siuserxiaowei">复制微信号</button>
+            </span>
+            <button type="button" class="qr-trigger" id="qrTrigger" aria-label="点击放大查看 siuser小伟 的微信二维码">
+              <img class="wechat-qr" src="assets/contact/wechat-qrcode.jpg" alt="siuser小伟的微信二维码" width="108" height="108" loading="lazy" />
+              <span>点击放大</span>
+            </button>
           </div>
         </div>
       </section>
     </main>
   </div>
 
+  <!-- Footer -->
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong>KOSX 11.28 深圳前海线下交流会复盘</strong>
-        <p>整理自 2026-11-28 飞书妙记两段原始逐字稿、活动群聊记录与嘉宾课件，保留真实数据与踩坑细节供社群复盘参考。</p>
-      </div>
-      <a href="#top" class="back-top" id="backTop">回到顶部 ↑</a>
+      <p>整理自 2026-11-28 KOSX 深圳前海线下交流会飞书妙记原始逐字稿、活动微信群记录与嘉宾公开课件；部分语音转写细节已结合群聊交叉校对，如有疏漏欢迎通过上方 X / 微信告知勘误。</p>
+      <a href="#top" class="back-top">回到顶部 ↑</a>
     </div>
   </footer>
+
+  <!-- Floating Quick Contact Pill -->
+  <button type="button" class="floating-contact" data-scroll-contact aria-label="查看整理者 X 与微信">
+    <span>联系作者</span>
+    <b>𝕏 · 微信</b>
+  </button>
+
+  <!-- QR Lightbox Modal -->
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="微信二维码大图">
+    <div class="lightbox-card">
+      <img src="assets/contact/wechat-qrcode.jpg" alt="siuser小伟的微信二维码大图" />
+      <p>微信扫一扫添加 <strong>siuserxiaowei</strong></p>
+      <div class="lightbox-actions">
+        <button type="button" class="btn-copy-dark" data-copy-text="siuserxiaowei">复制微信号</button>
+        <button type="button" class="btn-close-lb" id="closeLightbox">关闭 (Esc)</button>
+      </div>
+    </div>
+  </div>
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
   <script src="app.js"></script>
