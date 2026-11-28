@@ -1383,7 +1383,7 @@ a.chip-link:hover {
   color: var(--ink);
 }
 
-/* Kim Logic Chain */
+/* Keane Logic Chain */
 .logic-chain {
   display: flex;
   flex-direction: column;
@@ -1761,6 +1761,24 @@ a.chip-link:hover {
   margin: 0;
   font-family: var(--font-display);
   font-size: 1.12rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+
+.guest-x-link {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: var(--accent);
+  text-decoration: none;
+  border-bottom: 1px dashed rgba(196, 61, 43, 0.45);
+}
+
+.guest-x-link:hover {
+  color: var(--ink);
+  border-bottom-color: var(--ink);
 }
 
 .mono-sub {
